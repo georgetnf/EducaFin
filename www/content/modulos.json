@@ -1,0 +1,1619 @@
+[
+  {
+    "id": "m1",
+    "ordem": 1,
+    "titulo": "História do dinheiro e fundamentos da economia",
+    "resumo": "Como as sociedades organizam trocas, preços, produção e instituições.",
+    "meta": "Interpretar o surgimento e as funções do dinheiro; compreender escassez, preços e trocas.",
+    "revisao": "O estudante deve explicar os seis conceitos centrais sem consultar o texto, acertar ao menos 80% das perguntas dos quizzes e identificar uma limitação de algum exemplo simplificado. Critério sugerido de domínio: 80% de acertos; a lição permanece disponível para revisão.",
+    "licoes": [
+      {
+        "id": "1.1",
+        "titulo": "Antes das moedas: trocas, obrigações e registros",
+        "paragrafos": [
+          "Quando pensamos em dinheiro, é natural imaginar que ele sempre existiu, como existem o fogo ou a roda. Mas as pessoas produziam, dividiam e trocavam bens milhares de anos antes de existirem moedas ou cédulas. Para entender o que o dinheiro é, vale começar pelo que havia antes dele: como comunidades inteiras conseguiam coordenar o trabalho e distribuir o que produziam sem um meio de pagamento universal.",
+          "Em muitas sociedades antigas, a circulação de bens acontecia por laços sociais. Havia presentes que criavam o dever de retribuir (a chamada reciprocidade), distribuição coletiva de alimentos controlada por um templo, um chefe ou uma família, tributos entregues a quem governava e, muito importante, dívidas. Alguém recebia cevada hoje e se comprometia a devolver a mesma quantidade, ou um pouco mais, depois da colheita. Essa promessa era lembrada pela comunidade ou registrada em tabuletas, marcas e contas. Ou seja: o crédito e o registro da dívida podem ser tão antigos quanto o dinheiro, ou até mais.",
+          "Também existiu, claro, a troca direta de um bem por outro, o escambo. Você entrega trigo e recebe ferramentas. O escambo é real e aparece em muitos contextos históricos, principalmente entre pessoas que não se conheciam bem ou em momentos de crise, quando a moeda perdia a confiança. O cuidado aqui é não transformar o escambo em uma fase obrigatória da história. Uma ideia muito repetida em livros populares diz que primeiro todos faziam escambo, depois inventaram a moeda para resolver os problemas. Os historiadores e antropólogos não encontraram evidência de que todas as sociedades tenham passado por uma etapa de escambo puro. Na prática, convivem diferentes arranjos ao mesmo tempo.",
+          "Por que o escambo é complicado em larga escala? Porque exige o que os economistas chamam de dupla coincidência de desejos: para a troca acontecer, você precisa encontrar alguém que tenha o que você quer e que, ao mesmo tempo, queira exatamente o que você tem para oferecer. Se a pessoa que tem ferramentas só aceita tecido, e você só tem trigo, a troca trava. Além disso, é difícil comparar valores (quantos sacos de trigo valem um arado?) e dividir bens que não podem ser cortados (meio boi?).",
+          "Diante disso, as sociedades desenvolveram soluções. Uma delas é fazer trocas em cadeia: troco trigo por tecido com um vizinho e depois tecido por ferramentas. Outra é registrar uma obrigação: o ferreiro entrega a ferramenta agora e anota que a agricultora deve certa quantidade de trigo na colheita. Uma terceira é usar um bem aceito por quase todos como meio de pagamento, o que nos leva às primeiras moedas, tema das próximas lições. Cada solução tem custos e riscos diferentes. Cadeias de troca consomem tempo; dívidas dependem de confiança e de alguma forma de cobrança; meios de pagamento precisam ser aceitos pelos outros.",
+          "Há uma lição prática importante para sua vida financeira: dinheiro, no fundo, é uma tecnologia social para resolver o problema da confiança e da coordenação entre pessoas. Quando você paga por transferência, usa um sistema que registra obrigações entre pessoas e instituições, algo que lembra, com muito mais velocidade, as tabuletas de dívida de milênios atrás. Entender essa origem ajuda a perceber por que a confiança nas instituições e nas regras importa tanto quanto o papel ou o metal."
+        ],
+        "exemplo": "Uma agricultora tem trigo e precisa de uma enxada. O ferreiro que faz enxadas prefere tecido, não trigo. Ela tem três caminhos: (1) trocar trigo por tecido com uma vizinha e depois o tecido pela enxada, o que leva tempo e depende de a vizinha topar; (2) combinar com o ferreiro que ele entrega a enxada agora e ela paga em trigo após a colheita, o que exige confiança; (3) usar algo que ambos aceitem como pagamento, como um metal conhecido. Cada caminho tem custo e risco próprios.",
+        "ideiaPrincipal": "O escambo é um tipo de troca, não uma etapa histórica obrigatória e universal; dívidas e registros também fazem parte da origem do dinheiro.",
+        "minutos": 4,
+        "atencao": "Não repita a frase \"o dinheiro foi inventado porque o escambo não funcionava\" como se fosse um fato comprovado para todas as sociedades. Ela é uma simplificação.",
+        "quiz": [
+          {
+            "pergunta": "O que significa \"dupla coincidência de desejos\"?",
+            "opcoes": [
+              "Dois produtos terem exatamente o mesmo preço",
+              "Duas moedas circularem juntas na mesma região",
+              "Encontrar alguém que tenha o que você quer e queira justamente o que você oferece",
+              "Duas pessoas desejarem o mesmo produto ao mesmo tempo"
+            ],
+            "correta": 2,
+            "explicacao": "É a dificuldade central do escambo: a troca só acontece se há coincidência entre o que cada lado tem e o que cada lado deseja."
+          },
+          {
+            "pergunta": "Qual afirmação está mais de acordo com o que historiadores e antropólogos discutem?",
+            "opcoes": [
+              "Todas as sociedades passaram por uma fase de escambo antes de usar moeda",
+              "A moeda surgiu em um único lugar e se espalhou sem variações",
+              "Antes da moeda, ninguém trocava nada",
+              "Dívidas e registros de obrigações já existiam e circulavam sem moedas metálicas"
+            ],
+            "correta": 3,
+            "explicacao": "Não há evidência de uma fase universal de escambo; relações de crédito, reciprocidade e registros de dívida estão entre as formas conhecidas de organizar trocas."
+          },
+          {
+            "pergunta": "A agricultora combina com o ferreiro que a enxada será paga em trigo depois da colheita. Qual elemento é indispensável para isso funcionar?",
+            "opcoes": [
+              "Que o trigo seja de ouro",
+              "Que exista confiança de que a dívida será paga",
+              "Que ambos usem moedas metálicas",
+              "Que a troca aconteça no mesmo dia"
+            ],
+            "correta": 1,
+            "explicacao": "Uma dívida só funciona se houver confiança (ou algum mecanismo de cobrança) de que a promessa será cumprida."
+          }
+        ]
+      },
+      {
+        "id": "1.2",
+        "titulo": "Da moeda-mercadoria às primeiras cunhagens",
+        "paragrafos": [
+          "Na lição anterior vimos que trocas e dívidas existiam sem moedas metálicas. Agora vamos entender como alguns objetos passaram a funcionar como referência de valor e meio de pagamento, até chegarem às primeiras moedas cunhadas. Esse caminho não foi uma linha reta, e diferentes regiões do mundo seguiram trajetórias diferentes.",
+          "Em várias épocas, sociedades usaram objetos relativamente reconhecíveis e aceitos por muitas pessoas como forma de pagamento ou referência de valor: conchas, sal, gado, grãos, peças de metal e outros bens. É o que se chama de moeda-mercadoria. Para um objeto funcionar bem nesse papel, ele precisa reunir algumas características. Precisa ser durável, para não estragar rapidamente; divisível, para permitir pagamentos pequenos e grandes; portátil, para ser levado de um lugar a outro; reconhecível, para que as pessoas saibam o que é e se é autêntico; e razoavelmente estável em valor, para não perder poder de compra de um dia para o outro. Repare que nenhum objeto reúne todas essas qualidades perfeitamente. Gado é valioso, mas difícil de dividir e de carregar. Sal é divisível, mas pode ser dissolvido pela umidade. Cada escolha envolve compromissos.",
+          "Os metais, como cobre, prata e ouro, tinham várias vantagens: duram muito, podem ser divididos em pedaços, são relativamente fáceis de transportar e têm aceitação em várias regiões. Mas havia um problema prático. Para saber quanto um pedaço de metal vale, é preciso pesar e verificar a pureza, algo trabalhoso e sujeito a enganos. Uma solução foi marcar peças com um sinal oficial indicando peso e composição. Assim nasceram as moedas cunhadas. Exemplos históricos conhecidos incluem as cunhagens do reino da Lídia, por volta do século VII a.C., na região da atual Turquia, embora existam discussões sobre datas e sobre o papel de outras regiões, como a China, que também desenvolveu formas próprias de moeda.",
+          "A marca de uma autoridade na moeda é interessante porque mostra que o valor monetário nunca dependeu apenas do material. Quem cunhava a moeda, geralmente um governante ou uma cidade, garantia (ou prometia garantir) o peso e a pureza. Além disso, governos podiam exigir pagamento de impostos em determinada moeda, o que criava procura por ela. Leis, tributos, hábito e redes de comércio ajudavam a decidir quais moedas eram aceitas. Em outras palavras, uma moeda vale em parte pelo que ela é e em parte pelo que as pessoas acreditam que outras pessoas aceitarão.",
+          "Essa dependência da confiança também explica por que moedas podiam ser adulteradas. Governos em dificuldades às vezes reduziam a quantidade de metal precioso nas moedas, misturando metais mais baratos, mas mantendo o mesmo valor nominal. Quando as pessoas percebiam, passavam a desconfiar, guardavam as moedas boas e usavam as piores, e os preços subiam. Esse tipo de episódio mostra que a qualidade do dinheiro depende de regras estáveis e de instituições confiáveis.",
+          "Para suas finanças pessoais, a conclusão é simples e útil: valor não é uma propriedade apenas física. Um bem, uma moeda ou um investimento valem o que valem por causa de características reais (durabilidade, escassez, utilidade) e também por aceitação, regras e confiança. Sempre que alguém lhe oferecer algo dizendo que tem \"valor garantido por si só\", pergunte quem garante, por quê e até quando."
+        ],
+        "exemplo": "Duas peças de metal têm exatamente o mesmo peso. Uma é de prata pura, com marca oficial reconhecida na cidade. A outra tem uma mistura de metais mais baratos, mas parece igual. No mercado, a primeira será aceita sem dificuldade e a segunda gerará desconfiança ou desconto. O material é parecido, mas pureza, autenticidade e aceitação mudam o valor.",
+        "ideiaPrincipal": "Dinheiro depende tanto de características físicas quanto de instituições e confiança.",
+        "minutos": 4,
+        "atencao": "Não conclua que \"o dinheiro vale o metal de que é feito\". Mesmo quando as moedas eram de metal precioso, o valor dependia também de leis, impostos, confiança e aceitação.",
+        "quiz": [
+          {
+            "pergunta": "Qual destas é uma característica desejável para um objeto funcionar como meio de pagamento?",
+            "opcoes": [
+              "Ser aceito apenas por uma família",
+              "Ser sempre produzido em grande quantidade",
+              "Ser raro a ponto de ninguém conseguir usá-lo",
+              "Ser durável, divisível e portátil"
+            ],
+            "correta": 3,
+            "explicacao": "Durabilidade, divisibilidade, portabilidade, reconhecimento e estabilidade tornam um objeto mais adequado para circular como pagamento."
+          },
+          {
+            "pergunta": "Por que a cunhagem de marcas oficiais nas moedas foi útil?",
+            "opcoes": [
+              "Porque tornava as moedas mais pesadas",
+              "Porque impedia o comércio entre cidades",
+              "Porque ajudava a indicar peso e composição, facilitando a aceitação",
+              "Porque eliminava qualquer risco de falsificação para sempre"
+            ],
+            "correta": 2,
+            "explicacao": "A marca oficial ajudava a identificar peso e pureza sem precisar pesar e testar o metal a cada troca, embora não eliminasse fraudes."
+          },
+          {
+            "pergunta": "O que o episódio de governos que misturavam metais baratos nas moedas ilustra?",
+            "opcoes": [
+              "Que moedas nunca circularam de fato",
+              "Que a confiança e as regras também sustentam o valor da moeda",
+              "Que o valor depende só do metal",
+              "Que o ouro é sempre mais valioso que a prata"
+            ],
+            "correta": 1,
+            "explicacao": "Quando as pessoas perdem a confiança, mesmo moedas que parecem iguais passam a ser aceitas com desconto: o valor também é social e institucional."
+          }
+        ]
+      },
+      {
+        "id": "1.3",
+        "titulo": "Papel-moeda, bancos e pagamentos digitais",
+        "paragrafos": [
+          "Carregar muito metal para pagar uma compra grande é pesado, caro e perigoso. Por isso, ao longo da história, surgiram instrumentos que permitiam pagar sem mover metal fisicamente. Nesta lição vamos acompanhar essa transformação até os pagamentos digitais de hoje e, principalmente, aprender a separar duas ideias que se misturam com frequência: a moeda e a tecnologia usada para transferi-la.",
+          "Comerciantes e depositantes passaram a guardar metais em casas de custódia, como ourives e bancos primitivos, recebendo em troca recibos de depósito. Com o tempo, esses recibos começaram a circular como forma de pagamento, porque todos sabiam que podiam ser trocados pelo metal guardado. Também surgiram instrumentos de crédito, como letras e promissórias, que representavam promessas de pagamento futuro. Quando bancos e governos passaram a emitir notas, o papel deixou de ser apenas um recibo e se tornou uma forma de moeda por si só, sustentada por leis, regras e pela aceitação geral. As trajetórias variaram muito entre regiões e períodos: cada país teve sua própria história de bancos, bancos centrais, lastro em metais e reformas monetárias.",
+          "Hoje convivem várias formas de dinheiro. Existe o dinheiro físico, isto é, cédulas e moedas emitidas pelo banco central. Existem os depósitos bancários, que são os saldos nas contas das pessoas e empresas. Existem transferências eletrônicas, como TED, DOC e Pix, que movimentam esses saldos de um lugar a outro. E existem instrumentos como cartões de débito e crédito, que funcionam como meios de acessar recursos ou de obter crédito para pagar.",
+          "É aqui que surge a diferença que precisa ficar clara. Uma cédula de real é uma forma de moeda: um papel emitido pelo banco central, aceito para pagar dívidas. O saldo da sua conta corrente, por sua vez, costuma representar uma obrigação do banco com você: o banco deve a você aquele valor e se compromete a entregá-lo em cédulas ou a transferi-lo quando você pedir. Já o Pix, o cartão e o aplicativo do banco não são novas moedas. São canais, ou seja, tecnologias para movimentar o saldo ou para dar ordens ao banco. Quando você paga com Pix, o valor continua sendo reais; o que muda é a forma de transferir esse valor.",
+          "Essa distinção ajuda a entender notícias e ofertas. Quando alguém diz que \"o cartão é uma moeda\", ou que \"o Pix é o dinheiro do futuro\", está misturando meio de pagamento com moeda. Também ajuda a perceber riscos diferentes. O dinheiro em cédulas pode ser perdido ou roubado, mas não depende de uma instituição para existir. O saldo em conta depende da solidez do banco e do sistema de garantias (no Brasil, o Fundo Garantidor de Créditos protege depósitos até certos limites). E o crédito do cartão não é dinheiro seu: é uma dívida que você assume e que precisa pagar.",
+          "Por fim, perceba que a tecnologia muda a velocidade, o custo e a conveniência, mas não elimina os fundamentos: pagamentos continuam dependendo de confiança, registros corretos, regras e instituições que funcionem. Quanto mais digital o sistema, mais importante se torna proteger senhas, conferir dados antes de confirmar uma transferência e desconfiar de golpes."
+        ],
+        "exemplo": "Você paga R$ 80 em dinheiro: as notas passam da sua carteira para a do vendedor, e nenhum banco precisa registrar nada naquele momento. Se paga os mesmos R$ 80 por Pix, seu banco reduz o seu saldo e o banco do vendedor aumenta o dele. Para os dois, o resultado prático é parecido. A infraestrutura, os registros e os riscos são diferentes.",
+        "ideiaPrincipal": "Não confunda a moeda com a tecnologia usada para transferi-la.",
+        "minutos": 4,
+        "atencao": "Cartão de crédito não é dinheiro extra: é um empréstimo de curto prazo que você precisa pagar. E Pix, cartão e transferência são meios de movimentar valores, não moedas diferentes.",
+        "quiz": [
+          {
+            "pergunta": "Qual alternativa descreve melhor o saldo de uma conta corrente?",
+            "opcoes": [
+              "Um presente do banco ao cliente",
+              "Uma obrigação do banco com você, que ele deve entregar ou transferir quando solicitado",
+              "Cédulas guardadas dentro do banco com o seu nome",
+              "Uma moeda diferente do real"
+            ],
+            "correta": 1,
+            "explicacao": "O saldo normalmente representa um direito seu contra a instituição financeira, que se compromete a entregá-lo em cédulas ou transferi-lo."
+          },
+          {
+            "pergunta": "O Pix é melhor descrito como:",
+            "opcoes": [
+              "Uma nova moeda criada para substituir o real",
+              "Um empréstimo do banco central",
+              "Um meio de movimentar valores em reais entre contas",
+              "Um tipo de investimento"
+            ],
+            "correta": 2,
+            "explicacao": "O Pix é um arranjo de pagamento: ele transfere valores que continuam sendo reais, apenas com outra tecnologia."
+          },
+          {
+            "pergunta": "Por que o cartão de crédito não deve ser tratado como \"dinheiro seu\"?",
+            "opcoes": [
+              "Porque é um crédito: uma dívida que será cobrada depois",
+              "Porque só funciona em lojas físicas",
+              "Porque não pode ser usado na internet",
+              "Porque seu valor muda todo dia"
+            ],
+            "correta": 0,
+            "explicacao": "No crédito, o banco paga a loja agora e você assume a obrigação de pagar o banco depois, possivelmente com juros se não quitar a fatura."
+          }
+        ]
+      },
+      {
+        "id": "1.4",
+        "titulo": "Para que serve o dinheiro?",
+        "paragrafos": [
+          "Se alguém lhe pedisse para explicar \"para que serve o dinheiro\", você provavelmente responderia \"para comprar coisas\". Está certo, mas incompleto. Os livros de economia costumam destacar três funções do dinheiro, e cada uma resolve um problema diferente. Entender essas funções ajuda a perceber por que um mesmo dinheiro pode ser ótimo para algumas finalidades e ruim para outras.",
+          "A primeira é a de meio de troca. Dinheiro é aquilo que as pessoas aceitam em pagamento. Em vez de procurar alguém que queira o seu trigo e tenha a ferramenta de que você precisa, você vende o trigo por dinheiro e usa o dinheiro para comprar a ferramenta de quem quiser. Essa função reduz muito o custo de encontrar parceiros de troca e torna possível o comércio em grande escala.",
+          "A segunda é a de unidade de conta. Quando todos os preços são expressos na mesma unidade, ficam fáceis de comparar. Se um livro custa R$ 40 e uma mochila R$ 160, sabemos de imediato que a mochila custa quatro vezes mais. Imagine ter que comparar preços de bens expressos em unidades diferentes (sacos de trigo, horas de trabalho, cabeças de gado). A unidade de conta também permite registrar dívidas, contratos, salários e contabilidade. Sem ela seria quase impossível planejar um orçamento ou comparar propostas.",
+          "A terceira é a de reserva de valor. Dinheiro permite guardar poder de compra para usar no futuro: você recebe hoje e consome daqui a alguns meses. Mas atenção: essa função é a mais frágil das três. A inflação reduz o que o dinheiro compra ao longo do tempo. Moedas podem perder valor diante de outras, e o dinheiro parado pode render pouco ou nada. Por isso, existem investimentos: eles tentam preservar ou aumentar o poder de compra ao longo do tempo, assumindo diferentes riscos. Reserva de valor não significa que o valor está garantido, apenas que o dinheiro pode ser usado para transportar poder de compra para depois.",
+          "O interessante é que as três funções não são desempenhadas igualmente bem em todas as situações. Em países que viveram inflação muito alta, as pessoas continuavam usando a moeda local para pequenos pagamentos do dia a dia (meio de troca), mas corriam para trocar o dinheiro por bens ou outras moedas assim que recebiam, pois ele perdia valor rapidamente (fraca reserva de valor). Em alguns casos, os preços passavam a ser cotados em outra moeda, o que significa que a unidade de conta também mudava. Por isso é útil analisar cada função separadamente.",
+          "Na prática, essa ideia tem consequências diretas para você. Dinheiro na carteira serve muito bem como meio de troca, mas é uma péssima reserva de valor por longos períodos. Dinheiro na conta corrente sem render também perde poder de compra com a inflação. E ao comparar preços ao longo dos anos, é preciso lembrar que a unidade de conta (o real) tem valor diferente em momentos diferentes: R$ 100 em 2010 não compram o mesmo que R$ 100 hoje."
+        ],
+        "exemplo": "Um livro custa R$ 40 e uma mochila R$ 160. Usando o real como unidade de conta, você vê que a mochila equivale a quatro livros. Se você recebe R$ 400 de salário e guarda R$ 100 por seis meses, está usando o dinheiro como reserva de valor, mas, se os preços subirem 5% nesse período, os R$ 100 guardados comprarão menos do que compravam antes.",
+        "ideiaPrincipal": "Usar dinheiro para comparar preços e pagar é diferente de conseguir preservar seu poder de compra ao longo do tempo.",
+        "minutos": 4,
+        "atencao": "Ser aceito para pagamentos hoje não garante que o dinheiro preservará seu poder de compra amanhã. Meio de troca e reserva de valor são funções diferentes.",
+        "quiz": [
+          {
+            "pergunta": "Comparar o preço de um livro e de uma mochila usando o real é um exemplo de qual função do dinheiro?",
+            "opcoes": [
+              "Lastro",
+              "Meio de troca",
+              "Reserva de valor",
+              "Unidade de conta"
+            ],
+            "correta": 3,
+            "explicacao": "A unidade de conta serve para expressar e comparar preços e dívidas na mesma medida."
+          },
+          {
+            "pergunta": "Qual função do dinheiro é mais afetada pela inflação?",
+            "opcoes": [
+              "Nenhuma das funções",
+              "Reserva de valor",
+              "Unidade de conta apenas",
+              "Meio de troca apenas"
+            ],
+            "correta": 1,
+            "explicacao": "A inflação reduz o poder de compra do dinheiro ao longo do tempo, enfraquecendo sua capacidade de preservar valor."
+          },
+          {
+            "pergunta": "Uma moeda com inflação muito alta ainda pode ser usada em compras pequenas do dia a dia. Isso mostra que:",
+            "opcoes": [
+              "A inflação não afeta preços",
+              "As funções do dinheiro podem ser desempenhadas com qualidades diferentes",
+              "Todas as funções falham ao mesmo tempo",
+              "O dinheiro não precisa de confiança"
+            ],
+            "correta": 1,
+            "explicacao": "Uma moeda pode funcionar razoavelmente como meio de troca e ser fraca como reserva de valor, por isso as funções são analisadas separadamente."
+          }
+        ]
+      },
+      {
+        "id": "1.5",
+        "titulo": "Escassez, incentivos e custo de oportunidade",
+        "paragrafos": [
+          "A palavra \"economia\" costuma lembrar bolsa de valores, inflação ou notícias sobre o dólar. Mas, no fundo, a economia estuda algo muito próximo do cotidiano: como pessoas, empresas e governos fazem escolhas quando não podem ter tudo. Essa ideia simples, a escassez, é a base de quase tudo que veremos nos próximos módulos.",
+          "Escassez não significa que tudo é raro ou que falta comida. Significa que os recursos (tempo, dinheiro, trabalho, matéria-prima, capacidade das máquinas) são limitados, enquanto as necessidades e os objetivos são numerosos e variados. Uma pessoa rica também enfrenta escassez: ela tem 24 horas por dia, como qualquer outra. Um governo com orçamento grande também precisa escolher entre construir uma escola ou um hospital. Se não existisse escassez, não haveria necessidade de escolher e a economia não teria o que estudar.",
+          "Quando escolhemos, abrimos mão de outras possibilidades. O custo de oportunidade é o valor da melhor alternativa que deixamos de escolher. Ele não é necessariamente um gasto em dinheiro. Se você passa duas horas assistindo a uma série, o custo de oportunidade pode ser o estudo que deixou de fazer, o descanso, o trabalho remunerado ou o tempo com a família, aquela entre as alternativas que você mais valorizava. Repare que o conceito se aplica também a quem tem dinheiro: se você usa R$ 10.000 para comprar uma moto, o custo de oportunidade inclui o que esse dinheiro poderia ter rendido investido ou o curso que poderia ter pago.",
+          "Outro conceito fundamental é o de incentivos. Incentivos são fatores que alteram os custos e os benefícios percebidos de uma ação e, por isso, podem mudar decisões. Um desconto para pagamento à vista incentiva pagar à vista; uma multa por atraso incentiva pagar em dia; um bônus por meta incentiva certo comportamento. Mas pessoas não reagem sempre da mesma maneira: elas têm valores, informações e circunstâncias diferentes, e incentivos podem ter efeitos inesperados. Um exemplo clássico é uma multa pequena para pais que se atrasam para buscar crianças na escola, que, em alguns experimentos, aumentou os atrasos porque passou a parecer um \"preço\" que se pode pagar em vez de uma regra social a respeitar.",
+          "A análise econômica descreve trade-offs (trocas compensatórias entre alternativas) e ajuda a avaliar consequências. Ela não determina, por si só, quais objetivos morais ou sociais devem ser escolhidos. Dizer que uma política tem um custo de oportunidade alto não significa que ela seja errada; significa que, ao escolhê-la, deixamos de fazer outras coisas, e vale a pena fazer isso de olhos abertos. O mesmo vale para a vida pessoal: estudar à noite tem custo de oportunidade (descanso, renda de um bico), mas pode valer a pena pelos benefícios futuros.",
+          "Para suas finanças, a pergunta mais útil que o conceito oferece é: \"o que estou deixando de fazer ao escolher isso?\". Antes de uma compra grande, de um financiamento ou de aceitar um trabalho, listar as principais alternativas e seus custos ajuda a tomar decisões mais conscientes e menos impulsivas."
+        ],
+        "exemplo": "Você tem duas horas livres no sábado. Pode estudar para uma prova ou fazer um trabalho remunerado que pagaria R$ 60. Se optar por estudar, o custo de oportunidade será a renda de R$ 60 que deixou de receber (e vice-versa, se trabalhar, o custo será o estudo que deixou de fazer). Isso não torna nenhuma das escolhas errada: apenas mostra o que cada uma envolve.",
+        "ideiaPrincipal": "Toda escolha envolve alternativas; o custo de oportunidade não é necessariamente uma despesa em dinheiro.",
+        "minutos": 4,
+        "atencao": "Custo de oportunidade não é o mesmo que gasto: mesmo uma decisão que não custa dinheiro (como passar o dia descansando) tem custo de oportunidade, que é aquilo que você deixou de fazer.",
+        "quiz": [
+          {
+            "pergunta": "O que significa escassez na economia?",
+            "opcoes": [
+              "Que tudo é raro e caro",
+              "Que o governo controla todos os preços",
+              "Que os recursos são limitados diante das necessidades e objetivos",
+              "Que só existem bens de luxo"
+            ],
+            "correta": 2,
+            "explicacao": "Escassez é a limitação de tempo, dinheiro e recursos diante de objetivos variados; ela obriga a escolher, inclusive os mais ricos."
+          },
+          {
+            "pergunta": "Maria pode gastar R$ 500 em um curso ou em uma viagem. Escolhe o curso. O custo de oportunidade dessa escolha é:",
+            "opcoes": [
+              "O valor total do curso mais a viagem",
+              "Zero, pois ela ganhou conhecimento",
+              "A viagem que ela deixou de fazer (a melhor alternativa descartada)",
+              "Os R$ 500 gastos, apenas"
+            ],
+            "correta": 2,
+            "explicacao": "O custo de oportunidade é o valor da melhor alternativa não escolhida, aqui, a viagem."
+          },
+          {
+            "pergunta": "Sobre incentivos, qual afirmação é mais adequada?",
+            "opcoes": [
+              "Não influenciam decisões",
+              "Só funcionam com dinheiro",
+              "Eles alteram custos e benefícios percebidos, mas as pessoas podem reagir de formas diferentes",
+              "Eles sempre produzem exatamente o resultado esperado"
+            ],
+            "correta": 2,
+            "explicacao": "Incentivos mudam custos e benefícios percebidos e influenciam decisões, mas os efeitos dependem de valores, informação e contexto."
+          }
+        ]
+      },
+      {
+        "id": "1.6",
+        "titulo": "Oferta, demanda, preços e mercados",
+        "paragrafos": [
+          "Por que o preço da gasolina sobe e desce? Por que passagens aéreas custam mais em feriados? Por que o tomate fica caro em certas épocas? Boa parte dessas perguntas pode ser entendida com um modelo simples e poderoso: oferta e demanda. Nesta lição você vai aprender a usá-lo como uma lente de leitura e, ao mesmo tempo, a conhecer seus limites.",
+          "A demanda descreve quanto os compradores estão dispostos e aptos a adquirir de um bem em diferentes níveis de preço, em determinado período. Quando o preço sobe, em geral, a quantidade demandada tende a cair, já que mais pessoas desistem, substituem por outro produto ou compram menos. Quando o preço cai, a quantidade demandada tende a aumentar. A oferta, por sua vez, descreve quanto os vendedores estão dispostos a disponibilizar em diferentes preços. Preços mais altos tornam a produção mais atraente, e a quantidade ofertada tende a aumentar; preços muito baixos podem fazer produtores reduzirem a oferta.",
+          "O ponto em que a quantidade que os compradores querem comprar é igual à que os vendedores querem vender é chamado de equilíbrio. Em um modelo simples, o preço tende a se aproximar desse ponto: se o preço está alto demais, sobram produtos e os vendedores reduzem o preço; se está baixo demais, faltam produtos e o preço sobe. O modelo, porém, parte de uma condição importante, \"mantidas as demais condições constantes\" (o latim ceteris paribus). Isso significa que estamos analisando o efeito de uma mudança de cada vez.",
+          "Na vida real, muita coisa muda ao mesmo tempo. A demanda pode aumentar por causa de renda maior, mudança de gosto, preço de produtos substitutos, expectativas ou campanhas de publicidade. A oferta pode mudar por custos de produção, tecnologia, clima, impostos, regras e número de vendedores. Quando a demanda aumenta e a oferta fica igual, o preço tende a subir; quando a oferta aumenta e a demanda fica igual, o preço tende a cair. Se as duas mudam ao mesmo tempo, o resultado depende da intensidade de cada movimento.",
+          "O modelo é uma ferramenta, não uma descrição completa de todo mercado. Em mercados com monopólio (um único vendedor), com poucos vendedores combinando preços, com regras que limitam preços, ou com informação desigual entre quem compra e quem vende, os preços podem se comportar de maneira diferente. Mercados de produtos essenciais, como remédios, podem ter demanda pouco sensível ao preço, pois as pessoas precisam comprar mesmo caro. E existem custos que não aparecem no preço, como a poluição gerada na produção, que os economistas chamam de externalidades.",
+          "Para sua vida financeira, o modelo ajuda a planejar. Saber que preços tendem a subir em períodos de alta procura (férias, datas comemorativas) ajuda a decidir quando comprar. Perceber que promoções e liquidações ocorrem quando há excesso de estoque ajuda a negociar. E entender que preço é um sinal, que transmite informação sobre escassez e demanda, ajuda a não se enganar achando que um preço baixo é sempre um bom negócio ou que um preço alto é sempre sinal de qualidade."
+        ],
+        "exemplo": "Uma quebra de safra reduz a oferta de uma fruta. Mantida a demanda, o preço tende a subir. Se, em seguida, outra região tem uma boa colheita e o produto passa a ser importado, a oferta volta a crescer e a pressão sobre o preço diminui. O que mudou não foi o gosto das pessoas, e sim a quantidade disponível.",
+        "ideiaPrincipal": "Preços transmitem informação sobre escassez e demanda, mas não capturam todos os custos sociais e ambientais.",
+        "minutos": 4,
+        "atencao": "Preço baixo nem sempre significa bom negócio, e preço alto nem sempre significa qualidade. O preço é um sinal de mercado, não uma medida completa de valor ou de custo social.",
+        "quiz": [
+          {
+            "pergunta": "Em um modelo simples, mantidas as demais condições constantes, o que tende a acontecer com a quantidade demandada quando o preço sobe?",
+            "opcoes": [
+              "Aumenta",
+              "Diminui",
+              "Permanece sempre igual",
+              "Fica igual à quantidade ofertada"
+            ],
+            "correta": 1,
+            "explicacao": "Com preços mais altos, compradores tendem a comprar menos, substituir ou desistir: a quantidade demandada tende a cair."
+          },
+          {
+            "pergunta": "Uma seca reduz a oferta de um alimento, e a demanda continua igual. O que tende a acontecer com o preço?",
+            "opcoes": [
+              "Cair",
+              "Subir",
+              "Ficar exatamente igual",
+              "Zerar"
+            ],
+            "correta": 1,
+            "explicacao": "Com menos produto disponível para a mesma procura, o preço tende a subir."
+          },
+          {
+            "pergunta": "Qual é um limite do modelo de oferta e demanda?",
+            "opcoes": [
+              "Em mercados com monopólio ou informação desigual, os preços podem se comportar de forma diferente",
+              "Só vale em países ricos",
+              "Só vale para produtos importados",
+              "Ele explica perfeitamente todos os mercados"
+            ],
+            "correta": 0,
+            "explicacao": "O modelo é uma ferramenta; monopólios, regras e assimetrias de informação exigem análises adicionais."
+          }
+        ]
+      }
+    ],
+    "imagem": "img/m1",
+    "avisoEducativo": false,
+    "alt": "Moeda antiga dourada, saco de moedas, balança, concha e cristal de sal, símbolos da história do dinheiro."
+  },
+  {
+    "id": "m2",
+    "ordem": 2,
+    "titulo": "Finanças pessoais e matemática financeira",
+    "resumo": "Organizar recursos, quantificar decisões e construir segurança financeira.",
+    "meta": "Elaborar orçamento, reconhecer situação patrimonial e aplicar cálculos financeiros.",
+    "revisao": "O estudante deve explicar os seis conceitos centrais sem consultar o texto, acertar ao menos 80% das perguntas dos quizzes e identificar uma limitação de algum exemplo simplificado. Critério sugerido de domínio: 80% de acertos; a lição permanece disponível para revisão.",
+    "licoes": [
+      {
+        "id": "2.1",
+        "titulo": "Receitas, despesas e o orçamento",
+        "paragrafos": [
+          "Finanças pessoais começam por uma pergunta simples: para onde vai o seu dinheiro? Muita gente tem uma ideia aproximada de quanto ganha, mas não de quanto gasta. O orçamento é a ferramenta que transforma essa percepção vaga em números concretos, e é o primeiro passo para tomar decisões melhores.",
+          "Receita é toda entrada de recursos: salário, rendimentos, aluguéis recebidos, vendas, pagamentos de trabalhos extras, benefícios. Despesa é a saída de recursos associada a consumo, obrigações ou serviços: aluguel, mercado, transporte, contas de luz, mensalidades, lazer. O orçamento é o registro organizado de receitas e despesas de um período, geralmente um mês, e serve para enxergar o que entra, o que sai e o que sobra ou falta.",
+          "Para que o orçamento seja útil, vale classificar. Entre as receitas, separe as recorrentes (que se repetem, como o salário) das eventuais (como um bônus ou a venda de um objeto). Entre as despesas, há as fixas (valor praticamente igual todo mês, como aluguel e mensalidade escolar), as variáveis (que mudam, como mercado, transporte e lazer) e as extraordinárias (que aparecem de vez em quando, como IPVA, matrícula, conserto do carro ou presentes de fim de ano). Muita gente se desequilibra justamente por esquecer despesas extraordinárias que, na verdade, são previsíveis: o IPVA vem todo ano, apenas não todo mês.",
+          "O primeiro passo é registrar valores reais, e não confiar na memória. Despesas pequenas, como lanche, aplicativos, taxas bancárias e assinaturas, parecem insignificantes isoladamente, mas somadas podem representar uma parte importante do mês. Anote por algumas semanas, no caderno, em planilha ou em um aplicativo como o EducaFin, e só depois tire conclusões. O dado real quase sempre surpreende.",
+          "Um orçamento não existe para proibir gastos. Ele é um instrumento de decisão: mostra quanto do dinheiro vai para necessidades e para os objetivos que você escolheu, e quanto vai para o resto. Se você descobre que 40% da renda vai para moradia, 25% para alimentação e quase nada para a reserva, pode decidir conscientemente o que mudar. Também não existe um orçamento \"certo\" para todos. Cada família tem renda, tamanho, cidade e prioridades diferentes.",
+          "Uma regra útil é lembrar que saldo positivo no mês não é o mesmo que patrimônio acumulado. O saldo do período é receitas menos despesas; se você tem R$ 400 de sobra, esse valor só vira patrimônio se for de fato guardado ou investido, e não gasto no mês seguinte. Além disso, o saldo só é confiável se todos os gastos tiverem sido incluídos. Muitos orçamentos \"fecham\" no papel porque esquecem despesas, e a conta bancária mostra a verdade no final do mês.",
+          "Para começar, use três passos: liste todas as receitas do mês; liste todas as despesas, mesmo as pequenas, classificando como fixas, variáveis ou extraordinárias; e calcule o saldo. Depois defina uma ou duas metas concretas, como reduzir uma categoria ou guardar um valor fixo, e revise o orçamento todo mês."
+        ],
+        "exemplo": "Receitas mensais: R$ 3.200. Despesas: moradia R$ 900; alimentação R$ 700; transporte R$ 350; contas R$ 300; outros R$ 550, total R$ 2.800. Saldo do mês: 3.200 − 2.800 = R$ 400. Esse valor só existe de verdade se todas as despesas tiverem sido incluídas, inclusive as pequenas e as anuais divididas por 12.",
+        "ideiaPrincipal": "Saldo do período = receitas − despesas; saldo positivo não é necessariamente patrimônio acumulado.",
+        "minutos": 4,
+        "atencao": "Saldo positivo no mês não é patrimônio acumulado: ele só se torna patrimônio se for guardado ou investido. E o saldo só é confiável se nenhuma despesa ficou de fora.",
+        "quiz": [
+          {
+            "pergunta": "Qual das despesas abaixo é classificada como fixa?",
+            "opcoes": [
+              "Conserto inesperado do carro",
+              "Presente de aniversário",
+              "Mercado do mês",
+              "Aluguel de valor constante"
+            ],
+            "correta": 3,
+            "explicacao": "Despesas fixas têm valor praticamente igual a cada mês, como aluguel e mensalidades."
+          },
+          {
+            "pergunta": "Uma pessoa recebe R$ 2.500 e tem despesas de R$ 2.150 no mês. Qual é o saldo do período?",
+            "opcoes": [
+              "R$ 4.650",
+              "R$ 250",
+              "R$ 350",
+              "R$ 2.150"
+            ],
+            "correta": 2,
+            "explicacao": "Saldo = receitas − despesas = 2.500 − 2.150 = R$ 350."
+          },
+          {
+            "pergunta": "Por que é importante registrar até as despesas pequenas?",
+            "opcoes": [
+              "Porque somadas podem ser relevantes e a memória costuma falhar",
+              "Porque o banco exige",
+              "Porque elas nunca importam",
+              "Porque reduzem automaticamente a renda"
+            ],
+            "correta": 0,
+            "explicacao": "Pequenos gastos recorrentes somam valores relevantes e só aparecem com registro real, não com memória."
+          }
+        ]
+      },
+      {
+        "id": "2.2",
+        "titulo": "Necessidades, desejos e decisões de consumo",
+        "paragrafos": [
+          "Toda compra é uma decisão, e muitas delas são tomadas no automático. Nesta lição você vai aprender a diferenciar necessidades de desejos, a comparar preços de forma justa e a reconhecer influências que empurram o consumo sem que a gente perceba.",
+          "Necessidades são bens e serviços importantes para a manutenção e a segurança da vida: alimentação, moradia, saúde, transporte básico, vestuário essencial, educação. Desejos são preferências que podem variar com a renda, a cultura e o contexto: um celular mais moderno, uma viagem, roupas de marca, refeições em restaurantes. A fronteira nem sempre é clara. Acesso à internet pode ser luxo para uma pessoa e instrumento de trabalho para outra que atua remotamente. Um carro pode ser desejo em uma cidade com bom transporte público e necessidade em uma região sem alternativas. Por isso, a classificação é pessoal, mas deve ser honesta.",
+          "Uma pergunta ajuda: \"se eu não comprar isso, o que acontece?\". Se a resposta envolve saúde, segurança, trabalho ou obrigações básicas, provavelmente é necessidade. Se envolve apenas menos conforto ou prazer, é desejo, o que não significa que seja proibido. Desejos fazem parte de uma vida boa. O ponto é escolher com consciência e dentro do orçamento, sem comprometer as necessidades e os objetivos de longo prazo.",
+          "Na hora de comparar opções, olhe para além da parcela mensal. Considere o preço total, a durabilidade, o custo de manutenção e a frequência de uso. Um tênis de R$ 400 que dura dois anos pode ser mais barato por mês de uso do que um de R$ 150 que dura quatro meses. Um eletrodoméstico mais econômico em energia pode compensar o preço maior ao longo dos anos. Já um produto muito barato que quebra rápido pode ser mais caro no final. O raciocínio é: qual o custo por uso, e não apenas o preço de etiqueta.",
+          "Cuidado especial com parcelamentos. Parcelas pequenas dão a impressão de que o produto cabe no bolso, mas podem incluir juros embutidos. Para comparar de forma justa, some todas as parcelas e compare com o preço à vista; observe também as datas de vencimento e as condições do contrato. Em alguns casos o parcelamento sem juros é equivalente ao preço à vista e pode ser interessante, principalmente se o dinheiro à vista puder render ou cobrir uma emergência. Em outros, o desconto à vista é maior do que a vantagem de parcelar.",
+          "Também vale reconhecer o que influencia o consumo: hábitos, publicidade, redes sociais, pressão do grupo, estados emocionais (comprar por tédio, ansiedade ou recompensa) e gatilhos como \"últimas unidades\" e \"só hoje\". Promoções são bem-vindas quando você já pretendia comprar o item. Uma compra desnecessária continua desnecessária, mesmo com 50% de desconto: você gastou o que não precisava gastar.",
+          "Duas técnicas simples ajudam muito: esperar 48 horas antes de compras não essenciais acima de certo valor, para ver se o desejo continua, e definir uma quantia mensal para gastos livres, sem culpa e sem comprometer o orçamento."
+        ],
+        "exemplo": "Um item custa R$ 600 à vista ou seis parcelas de R$ 115. As parcelas somam 6 × 115 = R$ 690, ou seja, R$ 90 acima do preço à vista. Antes de decidir, compare também os vencimentos e as condições do contrato, e pergunte se o dinheiro à vista teria outro uso melhor (como cobrir uma emergência ou render).",
+        "ideiaPrincipal": "Preço parcelado e preço à vista precisam ser comparados em bases equivalentes.",
+        "minutos": 4,
+        "atencao": "Parcela que cabe no bolso não significa que o produto cabe no orçamento. Compare sempre o valor total pago com o preço à vista.",
+        "quiz": [
+          {
+            "pergunta": "Um produto custa R$ 900 à vista ou 10 parcelas de R$ 100. Qual é a diferença total entre pagar parcelado e à vista?",
+            "opcoes": [
+              "R$ 0",
+              "R$ 100",
+              "R$ 1.000",
+              "R$ 10"
+            ],
+            "correta": 1,
+            "explicacao": "10 × 100 = R$ 1.000; menos R$ 900 à vista dá R$ 100 a mais no parcelamento."
+          },
+          {
+            "pergunta": "Por que olhar a durabilidade e o custo de manutenção antes de comprar?",
+            "opcoes": [
+              "Porque produtos caros nunca quebram",
+              "Porque o preço de etiqueta pode não refletir o custo real ao longo do uso",
+              "Porque parcelas ficam menores",
+              "Porque a durabilidade não influencia nada"
+            ],
+            "correta": 1,
+            "explicacao": "Comparar custo por uso e manutenção evita escolher o item \"barato\" que acaba saindo mais caro."
+          },
+          {
+            "pergunta": "Uma promoção de 50% em um item que você não precisava:",
+            "opcoes": [
+              "Sempre significa economia",
+              "Continua sendo gasto desnecessário",
+              "Aumenta seu patrimônio",
+              "Elimina a necessidade de orçamento"
+            ],
+            "correta": 1,
+            "explicacao": "Promoção reduz o preço, mas não transforma uma compra desnecessária em economia."
+          }
+        ]
+      },
+      {
+        "id": "2.3",
+        "titulo": "Patrimônio, liquidez e reserva de emergência",
+        "paragrafos": [
+          "Ganhar bem e ser rico são coisas diferentes. Renda é o que entra periodicamente; patrimônio é o que se acumulou. Esta lição apresenta três conceitos centrais para a segurança financeira: patrimônio líquido, liquidez e reserva de emergência.",
+          "Ativos são bens e direitos que têm valor: dinheiro em conta, investimentos, imóveis, veículos, equipamentos. Passivos são obrigações a pagar: financiamentos, empréstimos, faturas de cartão, contas atrasadas. O patrimônio líquido é a diferença: ativos menos passivos. Se você tem R$ 90.000 em um imóvel, mas deve R$ 70.000 do financiamento, o patrimônio líquido ligado a esse imóvel é de R$ 20.000. Uma pessoa pode ter renda alta e patrimônio líquido baixo, se gasta quase tudo ou acumula dívidas; outra pode ter renda moderada e patrimônio crescente, se poupa com regularidade.",
+          "É importante não confundir três ideias: salário mensal (fluxo de entrada), dinheiro disponível (o que você pode usar hoje) e patrimônio líquido (o que sobraria se você vendesse tudo e pagasse tudo). Um imóvel conta no patrimônio, mas não paga o mercado do mês. Além disso, o valor de muitos ativos é estimado e pode mudar: o imóvel só vale o que alguém pagar por ele, depois de custos de venda e impostos.",
+          "Aqui entra a liquidez: a facilidade de transformar um ativo em meio de pagamento rapidamente e sem perda material de valor. Dinheiro em conta tem liquidez máxima. Um investimento resgatável no dia seguinte, também muito alta. Um imóvel tem baixa liquidez: vender leva meses e pode exigir desconto. Um carro está no meio do caminho. Liquidez não é boa ou má em si; depende do objetivo. Para o dinheiro das emergências, é essencial.",
+          "A reserva de emergência é um valor guardado para imprevistos: perda de renda, problema de saúde, conserto urgente, despesas inesperadas. Seu objetivo não é render o máximo, e sim estar disponível e seguro quando necessário. Por isso, deve ficar em aplicações de baixo risco e boa liquidez. O tamanho ideal depende de cada situação: despesas essenciais mensais, estabilidade da renda (servidor público e autônomo têm perfis diferentes), número de pessoas que dependem da renda e rede de proteção familiar. Uma referência comum é cobrir de três a seis meses de despesas essenciais, ou mais para rendas instáveis, mas é um ponto de partida, não uma regra fixa.",
+          "Sem reserva, qualquer imprevisto vira dívida, muitas vezes cara, como cartão rotativo ou cheque especial. Com reserva, o imprevisto é um problema, mas administrável. Construí-la é um processo gradual: comece com um primeiro objetivo pequeno (por exemplo, um mês de despesas essenciais) e aumente aos poucos, tratando o aporte como uma despesa fixa do orçamento.",
+          "Por fim, a reserva de emergência não deve ser usada para oportunidades, viagens ou compras desejadas. Se você a utilizar, reponha. E mantenha separada do dinheiro do dia a dia para evitar gastar sem perceber."
+        ],
+        "exemplo": "Ativos: R$ 15.000 em conta e R$ 90.000 em um imóvel, somando R$ 105.000. Passivo: financiamento de R$ 70.000. Patrimônio líquido simplificado: 105.000 − 70.000 = R$ 35.000. Mas só R$ 15.000 estão disponíveis para uma emergência hoje; o imóvel não pode ser usado para pagar um conserto urgente no dia seguinte.",
+        "ideiaPrincipal": "Patrimônio líquido, dinheiro disponível e salário mensal são medidas diferentes.",
+        "minutos": 3,
+        "atencao": "Patrimônio alto não é o mesmo que dinheiro disponível. Quem tem muitos bens de baixa liquidez e nenhuma reserva ainda pode sofrer com imprevistos.",
+        "quiz": [
+          {
+            "pergunta": "Maria tem R$ 20.000 em investimentos e R$ 80.000 em um carro e dívidas de R$ 30.000. Qual é o patrimônio líquido?",
+            "opcoes": [
+              "R$ 130.000",
+              "R$ 30.000",
+              "R$ 70.000",
+              "R$ 100.000"
+            ],
+            "correta": 2,
+            "explicacao": "Ativos: 20.000 + 80.000 = 100.000. Menos dívidas de 30.000 = R$ 70.000."
+          },
+          {
+            "pergunta": "Qual ativo tem, em geral, a menor liquidez?",
+            "opcoes": [
+              "Um investimento com resgate imediato",
+              "Dinheiro na conta corrente",
+              "Um imóvel",
+              "Saldo em conta digital"
+            ],
+            "correta": 2,
+            "explicacao": "Vender um imóvel costuma levar tempo e pode exigir desconto, portanto sua liquidez é baixa."
+          },
+          {
+            "pergunta": "O principal objetivo da reserva de emergência é:",
+            "opcoes": [
+              "Pagar viagens",
+              "Atender imprevistos com segurança e disponibilidade",
+              "Comprar ações",
+              "Maximizar o rendimento"
+            ],
+            "correta": 1,
+            "explicacao": "Segurança e liquidez são mais importantes que rentabilidade na reserva de emergência."
+          }
+        ]
+      },
+      {
+        "id": "2.4",
+        "titulo": "Porcentagens e juros simples",
+        "paragrafos": [
+          "Matemática financeira parece difícil, mas começa com ideias que você já usa: porcentagens e proporções. Dominar esse alicerce ajuda a entender descontos, aumentos, taxas de juros e a comparar propostas sem se deixar enganar. Nesta lição, vamos ver porcentagem e juros simples.",
+          "Porcentagem expressa uma proporção em uma base de cem. Dez por cento de R$ 300 são R$ 30, pois 10/100 × 300 = 30. Para calcular, transforme a porcentagem em decimal (10% = 0,10) e multiplique pelo valor. Aumento de 20% em R$ 50: 50 × 1,20 = R$ 60. Desconto de 20% em R$ 50: 50 × 0,80 = R$ 40. Um erro comum é achar que um aumento de 20% seguido de um desconto de 20% volta ao valor original: 50 × 1,20 × 0,80 = R$ 48. As bases são diferentes.",
+          "Uma taxa de juros informa quanto se cobra ou se remunera pelo uso de um capital em determinado período. Tão importante quanto o número é a unidade de tempo: 2% ao mês é muito diferente de 2% ao ano. Por isso, nunca compare taxas sem alinhar o período. Quando ler \"1,5% a.m.\" (ao mês) ou \"12% a.a.\" (ao ano), converta antes de decidir qual é mais vantajosa.",
+          "No regime de juros simples, o juro de cada período é calculado sempre sobre o valor original, o principal. A fórmula é J = C × i × n, em que C é o capital, i é a taxa por período (em decimal) e n é o número de períodos. O montante, valor final, é M = C + J. Como o juro por período é constante, o crescimento é linear: R$ 1.000 a 2% ao mês rendem R$ 20 por mês, sempre.",
+          "Quando você aplica a fórmula, a regra de ouro é alinhar a unidade temporal da taxa com a unidade de n. Se a taxa é mensal, n deve estar em meses; se for anual e o prazo for de 6 meses, use n = 0,5 ano ou converta a taxa. Misturar unidades leva a erros enormes.",
+          "Os juros simples aparecem em alguns contratos, em multas por atraso calculadas por dia, em exercícios e em cálculos aproximados. Contudo, muitos produtos financeiros, como financiamentos, cartão de crédito e investimentos, utilizam juros compostos, que veremos na próxima lição. Entender a diferença é importante: em prazos longos, o resultado pode ser muito diferente.",
+          "Uma dica prática: sempre que receber uma proposta com juros, pergunte quatro coisas. Qual é a taxa? Qual é o período a que ela se refere? O regime é simples ou composto? E qual será o valor total pago ou recebido no fim? Com essas respostas, você consegue comparar com segurança."
+        ],
+        "exemplo": "R$ 1.000 a juros simples de 2% ao mês durante cinco meses: J = 1.000 × 0,02 × 5 = R$ 100. Montante: 1.000 + 100 = R$ 1.100. Se o prazo fosse de 10 meses, o juro seria R$ 200, exatamente o dobro, característica do crescimento linear dos juros simples.",
+        "ideiaPrincipal": "Sempre alinhe a unidade temporal da taxa com o número de períodos.",
+        "minutos": 3,
+        "atencao": "Nunca misture unidades: taxa ao mês com prazo em anos (ou o contrário) produz resultado errado. Converta antes de calcular.",
+        "quiz": [
+          {
+            "pergunta": "Qual é o juro simples de R$ 2.000 a 3% ao mês durante 4 meses?",
+            "opcoes": [
+              "R$ 2.240",
+              "R$ 60",
+              "R$ 240",
+              "R$ 120"
+            ],
+            "correta": 2,
+            "explicacao": "J = 2.000 × 0,03 × 4 = R$ 240."
+          },
+          {
+            "pergunta": "Um produto de R$ 100 sobe 20% e depois recebe 20% de desconto. O preço final é:",
+            "opcoes": [
+              "R$ 100",
+              "R$ 96",
+              "R$ 120",
+              "R$ 104"
+            ],
+            "correta": 1,
+            "explicacao": "100 × 1,20 = 120; depois 120 × 0,80 = 96. Os percentuais incidem sobre bases diferentes."
+          },
+          {
+            "pergunta": "Por que não se deve comparar 2% ao mês com 2% ao ano diretamente?",
+            "opcoes": [
+              "Porque os dois números são iguais",
+              "Porque a unidade de tempo é diferente",
+              "Porque o ano tem mais dias",
+              "Porque o mês não conta"
+            ],
+            "correta": 1,
+            "explicacao": "A taxa só tem sentido junto com o período; é preciso converter antes de comparar."
+          }
+        ]
+      },
+      {
+        "id": "2.5",
+        "titulo": "Juros compostos e equivalência de taxas",
+        "paragrafos": [
+          "Albert Einstein costuma ser citado como autor da frase de que os juros compostos são a oitava maravilha do mundo, mas não há confirmação confiável de que ele a tenha dito. O que é certo é que os juros compostos têm um efeito poderoso, tanto a favor de quem investe quanto contra quem deve. Vamos entender por quê.",
+          "Nos juros compostos, os juros de cada período são somados ao capital e passam a render juros nos períodos seguintes. É o famoso \"juros sobre juros\". A fórmula do montante é M = C × (1 + i)^n, em que C é o capital inicial, i é a taxa por período (em decimal) e n é o número de períodos. O crescimento deixa de ser linear e passa a ser multiplicativo: a cada período, o saldo é multiplicado por (1 + i).",
+          "Compare com os juros simples. Com R$ 1.000 a 1% ao mês por 12 meses, os juros simples dariam R$ 120 (R$ 10 por mês). Nos compostos, o resultado é 1.000 × 1,01^12, aproximadamente R$ 1.126,83, ou seja, R$ 126,83 de juros. A diferença parece pequena em 12 meses, mas aumenta muito em prazos longos: em 30 anos (360 meses), a 1% ao mês, o mesmo capital se multiplicaria por cerca de 36 vezes (antes de inflação, impostos e custos), enquanto nos juros simples seria multiplicado por 4,6.",
+          "Isso leva a outra questão: equivalência de taxas. Em juros compostos, 1% ao mês não é equivalente a 12% ao ano. A taxa anual equivalente é (1,01)^12 − 1, aproximadamente 12,68% ao ano. Para converter taxas, use a relação: (1 + taxa anual) = (1 + taxa mensal)^12. E o inverso: taxa mensal = (1 + taxa anual)^(1/12) − 1. Esse tipo de conversão é essencial para comparar investimentos e financiamentos com períodos diferentes.",
+          "O efeito composto trabalha nos dois sentidos. Em um investimento, o tempo e a regularidade fazem o dinheiro crescer a uma velocidade crescente. Em uma dívida, como o cartão de crédito rotativo ou o cheque especial, os juros incidem sobre juros, e uma dívida modesta pode crescer rapidamente se não for paga. Por isso, quitar dívidas caras costuma ter prioridade sobre investir quando as taxas da dívida são muito maiores que o rendimento possível.",
+          "Na prática, outros fatores afetam o resultado: impostos sobre rendimentos, tarifas, variação das taxas ao longo do tempo (muitos investimentos têm rentabilidade variável) e condições contratuais. Os cálculos desta lição são simplificações para entender o mecanismo, e não promessas de retorno.",
+          "Duas lições práticas: começar cedo faz muita diferença, pois o tempo é o ingrediente mais importante do efeito composto; e taxas aparentemente pequenas importam. Uma diferença de 1 ponto percentual ao ano em tarifas ou rendimento, repetida por décadas, pode representar uma grande diferença no patrimônio final."
+        ],
+        "exemplo": "R$ 1.000 capitalizados a 1% ao mês por 12 meses: M = 1.000 × 1,01^12 ≈ R$ 1.126,83. Rendimento aproximado: R$ 126,83, antes de custos e tributos. Nos juros simples, o rendimento seria R$ 120. A taxa anual equivalente é de cerca de 12,68%, e não 12%.",
+        "ideiaPrincipal": "O poder dos juros compostos pode beneficiar investimentos e encarecer dívidas.",
+        "minutos": 3,
+        "atencao": "Não some taxas mensais para obter a taxa anual: 1% ao mês não é 12% ao ano em juros compostos. Use a conversão por potência.",
+        "quiz": [
+          {
+            "pergunta": "Qual é a fórmula do montante em juros compostos?",
+            "opcoes": [
+              "M = C × (1 + i)^n",
+              "M = C × i × n",
+              "M = C + i + n",
+              "M = C ÷ (1 + i)"
+            ],
+            "correta": 0,
+            "explicacao": "No regime composto, o capital é multiplicado por (1 + i) a cada período, resultando em M = C × (1 + i)^n."
+          },
+          {
+            "pergunta": "Por que 1% ao mês não equivale a exatamente 12% ao ano nos juros compostos?",
+            "opcoes": [
+              "Porque o ano tem 13 meses",
+              "Porque o banco cobra tarifa",
+              "Porque os juros de cada mês incidem também sobre os juros anteriores",
+              "Porque 1% é uma taxa baixa"
+            ],
+            "correta": 2,
+            "explicacao": "O efeito de juros sobre juros faz a taxa anual efetiva ser maior: (1,01)^12 − 1 ≈ 12,68%."
+          },
+          {
+            "pergunta": "O efeito dos juros compostos é prejudicial principalmente quando:",
+            "opcoes": [
+              "Se guarda dinheiro em conta",
+              "Se compra um produto à vista",
+              "Se deixa uma dívida de juros altos sem pagar",
+              "Se aplica em um investimento de longo prazo"
+            ],
+            "correta": 2,
+            "explicacao": "Em dívidas com juros altos, como o rotativo do cartão, juros sobre juros fazem o saldo crescer rapidamente."
+          }
+        ]
+      },
+      {
+        "id": "2.6",
+        "titulo": "Inflação, poder de compra e retorno real",
+        "paragrafos": [
+          "Imagine que há alguns anos você comprava uma refeição por R$ 20 e hoje paga R$ 28 pela mesma refeição. Seu salário também subiu, mas será que subiu o suficiente? Para responder, precisamos entender inflação e a diferença entre valores nominais e reais.",
+          "Inflação é o aumento generalizado e persistente do nível de preços. Não se trata de um produto específico ficar mais caro, e sim de um aumento que atinge uma grande parte dos bens e serviços e se mantém ao longo do tempo. Ela é medida por índices que acompanham o custo de uma cesta de produtos e serviços, como o IPCA (Índice de Preços ao Consumidor Amplo), calculado pelo IBGE, usado como referência oficial de inflação no Brasil. Outros índices, como o INPC e o IGP-M, medem cestas diferentes e são usados em contextos específicos, como reajustes de contratos.",
+          "Um detalhe importante: o índice mede uma média. A inflação que uma família sente pode ser diferente, porque o padrão de consumo varia. Uma família que gasta muito com aluguel, transporte e alimentação sentirá mais os preços desses itens do que a média. Outro ponto frequentemente mal-entendido: quando a inflação cai, isso significa que os preços estão subindo mais devagar, e não que estão baixando. Os preços acumulados continuam mais altos que antes. Quando os preços de fato caem de forma generalizada, o fenômeno é chamado deflação.",
+          "Como a inflação reduz o poder de compra, é essencial distinguir valores nominais (em reais correntes, sem ajuste) de valores reais (ajustados pela inflação). Um saldo de R$ 10.000 parado por cinco anos continua sendo R$ 10.000 nominais, mas pode comprar bem menos. Por isso, ao avaliar um investimento ou um reajuste salarial, a pergunta correta é: rendeu mais do que a inflação do período?",
+          "A relação exata entre retorno nominal, inflação e retorno real é: 1 + retorno real = (1 + retorno nominal) ÷ (1 + inflação). Um investimento que rende 10% em um ano, com inflação de 6%, tem retorno real de 1,10 ÷ 1,06 − 1, aproximadamente 3,77%. Uma aproximação simples é subtrair (10% − 6% = 4%), que funciona razoavelmente para taxas baixas, mas a fórmula exata é mais precisa, principalmente com inflações mais altas.",
+          "Além da inflação, o ganho real depende de impostos e custos. Se o investimento paga imposto de renda sobre o rendimento e cobra taxas, o retorno líquido (o que realmente fica com você) é menor que o bruto, e o retorno real líquido é calculado depois de descontar tudo isso, mais a inflação. Em alguns períodos, uma aplicação com rendimento nominal positivo pode ter retorno real negativo: o número de reais aumenta, mas o que eles compram diminui.",
+          "Na prática, isso reforça três hábitos: acompanhar a inflação ao negociar salário e contratos; não deixar dinheiro de longo prazo parado sem rendimento; e comparar investimentos por retorno real líquido, e não apenas pela taxa divulgada."
+        ],
+        "exemplo": "Um investimento rende 10% em um ano, e a inflação do período é de 6%. Retorno real = 1,10 ÷ 1,06 − 1 ≈ 3,77%, antes de impostos e custos. Se a inflação fosse de 12%, o retorno real seria 1,10 ÷ 1,12 − 1 ≈ −1,79%: o saldo aumentaria em reais, mas compraria menos.",
+        "ideiaPrincipal": "Rendimento nominal positivo não garante ganho real depois de inflação, tributos e custos.",
+        "minutos": 4,
+        "atencao": "Inflação menor não é preço menor. Quando a inflação desacelera, os preços ainda sobem, só que mais devagar.",
+        "quiz": [
+          {
+            "pergunta": "Um investimento rende 8% e a inflação do período é de 8%. O retorno real é aproximadamente:",
+            "opcoes": [
+              "Zero",
+              "16%",
+              "8%",
+              "−8%"
+            ],
+            "correta": 0,
+            "explicacao": "1,08 ÷ 1,08 − 1 = 0: o poder de compra se manteve, mas não aumentou."
+          },
+          {
+            "pergunta": "Quando a inflação cai de 10% para 5% ao ano, isso significa que:",
+            "opcoes": [
+              "Os preços voltaram ao nível de antes",
+              "Os preços continuam subindo, porém mais devagar",
+              "Os preços caíram 5%",
+              "A moeda se valorizou"
+            ],
+            "correta": 1,
+            "explicacao": "Queda da inflação é desaceleração dos aumentos, não queda dos preços (que seria deflação)."
+          },
+          {
+            "pergunta": "Qual é a diferença entre valor nominal e valor real?",
+            "opcoes": [
+              "O nominal inclui impostos",
+              "Não há diferença",
+              "O real é ajustado pela inflação; o nominal não",
+              "O real só vale para o dólar"
+            ],
+            "correta": 2,
+            "explicacao": "Valores nominais são em reais correntes; valores reais descontam o efeito da inflação para comparar poder de compra."
+          }
+        ]
+      }
+    ],
+    "imagem": "img/m2",
+    "avisoEducativo": false,
+    "alt": "Carteira com cédulas, calculadora, caderno de anotações e cofrinho de porquinho, símbolos do orçamento pessoal."
+  },
+  {
+    "id": "m3",
+    "ordem": 3,
+    "titulo": "Sistema financeiro, crédito e macroeconomia",
+    "resumo": "Entender instituições, empréstimos e o funcionamento agregado da economia.",
+    "meta": "Entender crédito e instituições e interpretar indicadores macroeconômicos.",
+    "revisao": "O estudante deve explicar os seis conceitos centrais sem consultar o texto, acertar ao menos 80% das perguntas dos quizzes e identificar uma limitação de algum exemplo simplificado. Critério sugerido de domínio: 80% de acertos; a lição permanece disponível para revisão.",
+    "licoes": [
+      {
+        "id": "3.1",
+        "titulo": "O que fazem bancos e outras instituições?",
+        "paragrafos": [
+          "Quase todo mundo usa um banco, mas poucas pessoas sabem o que ele faz de fato com o dinheiro. Entender o papel das instituições financeiras ajuda a escolher melhor produtos, a perceber riscos e a interpretar notícias sobre o sistema financeiro.",
+          "As instituições financeiras oferecem serviços que podem ser agrupados em quatro grandes funções: guardar recursos com segurança, facilitar pagamentos, conceder crédito e intermediar investimentos, além de ajudar a gerir riscos, como no caso dos seguros. Há diferentes tipos de instituição. Os bancos comerciais recebem depósitos e concedem empréstimos. Os bancos de investimento atuam em operações como emissão de ações e títulos. As cooperativas de crédito pertencem a seus associados. As corretoras intermediam a compra e a venda de investimentos. E as instituições de pagamento, como muitas carteiras digitais, oferecem contas de pagamento e transferências, com regras próprias. Cada tipo tem um regime regulatório específico, e o que um oferece nem sempre é igual ao que o outro oferece.",
+          "Os bancos funcionam como intermediários entre quem tem sobra de recursos e quem precisa de recursos. Pessoas e empresas depositam dinheiro; o banco empresta a outros clientes, cobrando juros maiores do que os que paga a quem depositou. A diferença, descontados custos, riscos e impostos, é uma das fontes de receita do banco, chamada de spread bancário. Em troca, o banco assume riscos: o de que o devedor não pague (risco de crédito) e o de que muitos depositantes queiram sacar ao mesmo tempo (risco de liquidez).",
+          "Uma ideia comum, mas simplificada, é que o banco pega o dinheiro dos depositantes e o empresta, literalmente, a outros clientes. Na economia moderna, o processo é mais sutil: quando um banco concede um empréstimo, ele registra um direito de receber (um ativo) e credita o valor na conta do cliente, o que cria um depósito. Isso quer dizer que a concessão de crédito pode criar moeda bancária. Mas há limites importantes: a demanda por crédito, a capacidade de pagamento dos clientes, as regras de capital e liquidez impostas pelos reguladores, o custo de se financiar e o fato de que, quando o cliente usa o dinheiro, ele costuma sair para outro banco, que precisa ser liquidado entre as instituições.",
+          "Por isso os bancos são supervisionados. No Brasil, o Banco Central regula e fiscaliza as instituições financeiras, exigindo níveis mínimos de capital (para absorver perdas), reservas e controles de risco. Existe também o Fundo Garantidor de Créditos (FGC), uma entidade privada sem fins lucrativos que protege depositantes e investidores de certos produtos até um limite por pessoa e por instituição (atualmente R$ 250 mil, com regras específicas sobre o teto total). Nem todo investimento tem essa cobertura, então vale conferir.",
+          "Na prática, antes de contratar um produto, vale perguntar: quem é a instituição e como ela é regulada? O produto é coberto pelo FGC? Quais são as tarifas? Qual o custo total de um empréstimo? E lembre-se: um banco pode ser digital, tradicional ou cooperativa, mas as regras de proteção, os custos e os riscos são o que de fato devem guiar a escolha."
+        ],
+        "exemplo": "Uma empresa toma R$ 200.000 emprestados para comprar máquinas. O banco registra um ativo (o direito de receber as parcelas) e credita o valor na conta da empresa. Ela paga as máquinas ao fornecedor, que recebe em outro banco. O banco original administra o risco de inadimplência e precisa cumprir exigências de capital e liquidez impostas pelo regulador.",
+        "ideiaPrincipal": "Criação de crédito não significa que bancos possam criar riqueza real sem limites.",
+        "minutos": 4,
+        "atencao": "Que bancos criem crédito não significa que possam criar riqueza real sem limites: regras, demanda, risco e liquidez restringem a concessão.",
+        "quiz": [
+          {
+            "pergunta": "Qual é uma das principais funções de um banco comercial?",
+            "opcoes": [
+              "Emitir cédulas de real",
+              "Fixar o preço dos alimentos",
+              "Definir a taxa Selic",
+              "Receber depósitos e conceder empréstimos"
+            ],
+            "correta": 3,
+            "explicacao": "Bancos comerciais intermediam recursos: recebem depósitos e concedem crédito, sob supervisão do Banco Central."
+          },
+          {
+            "pergunta": "O que é o spread bancário?",
+            "opcoes": [
+              "Um imposto sobre depósitos",
+              "Um tipo de cartão de crédito",
+              "O valor mínimo de abertura de conta",
+              "A diferença entre o que o banco cobra em empréstimos e o que paga pelos recursos"
+            ],
+            "correta": 3,
+            "explicacao": "O spread é a diferença entre as taxas cobradas e as pagas, que cobre custos, risco e lucro do banco."
+          },
+          {
+            "pergunta": "Por que os bancos não podem conceder crédito sem limites?",
+            "opcoes": [
+              "Porque o dinheiro físico acabaria",
+              "Porque há demanda, regras de capital e liquidez, risco de inadimplência e supervisão",
+              "Porque só o governo pode emprestar",
+              "Porque o crédito não existe"
+            ],
+            "correta": 1,
+            "explicacao": "Diversos fatores, como regulação, risco e demanda, restringem a capacidade de crédito dos bancos."
+          }
+        ]
+      },
+      {
+        "id": "3.2",
+        "titulo": "Crédito, amortização e custo efetivo",
+        "paragrafos": [
+          "Crédito é a possibilidade de usar hoje um poder de compra que você só terá no futuro, em troca da obrigação de pagar depois, geralmente com juros. Bem usado, ele ajuda a comprar uma casa, abrir um negócio ou fazer um curso. Mal usado, torna-se um peso. A diferença está em entender o custo real do que se está contratando.",
+          "O custo do crédito não é apenas a taxa de juros. Ele inclui tarifas de abertura, seguros embutidos, impostos como o IOF e outros encargos. No Brasil, o Custo Efetivo Total (CET) reúne esses encargos em um único percentual, e as instituições devem informá-lo. Por isso, ao comparar propostas, olhe o CET e o valor total a pagar, e não apenas a taxa de juros anunciada ou a parcela. Uma parcela pequena pode esconder um prazo longo e um custo total alto.",
+          "Quando você paga um empréstimo em parcelas, cada pagamento tem duas partes: uma amortiza (reduz) o principal e outra paga os juros sobre o saldo devedor e os encargos. No início, a parte de juros costuma ser maior, porque o saldo devedor é maior; com o tempo, a amortização ganha peso. Dois sistemas muito usados no Brasil são a Tabela Price e o SAC. Na Price, as parcelas são iguais do começo ao fim, o que facilita o planejamento, mas a amortização inicial é menor. No SAC (Sistema de Amortização Constante), a amortização é igual em todas as parcelas, de modo que a parcela começa maior e vai diminuindo, e o total de juros costuma ser menor. A escolha depende da capacidade de pagamento e das condições do contrato.",
+          "O prazo também muda o custo. Alongar o prazo reduz a parcela mensal, o que dá alívio imediato, mas aumenta os juros totais pagos, pois a dívida permanece por mais tempo. Se um empréstimo de R$ 10.000 passa de 12 para 36 parcelas, a parcela cai, mas você pagará muito mais juros no fim. Isso não significa que prazos longos sejam sempre ruins, e sim que é preciso comparar o custo total, e não só o impacto mensal.",
+          "Cuidado com a ilusão da parcela. Sempre pergunte: qual é o valor total que vou pagar? Qual é o CET? Posso quitar antecipadamente com desconto de juros? Há seguros ou serviços obrigatórios embutidos? A amortização antecipada pode ser um bom caminho para reduzir o custo, e a lei garante o direito de reduzir juros proporcionalmente ao quitar antes do prazo.",
+          "Também é importante conhecer as modalidades. O crédito consignado (com desconto em folha) costuma ter juros menores, porque o risco do banco é menor. O financiamento com garantia (como veículo ou imóvel) também tende a ter taxas menores que o crédito pessoal sem garantia. O cartão de crédito rotativo e o cheque especial estão entre as modalidades mais caras e devem ser evitados como forma de financiamento. Comparar modalidades pode representar uma enorme economia."
+        ],
+        "exemplo": "Um empréstimo de R$ 5.000 com 12 pagamentos de R$ 500 soma R$ 6.000: R$ 1.000 a mais que o valor recebido. Mas isso não é automaticamente uma taxa de 20% ao ano, pois você vai devolvendo o dinheiro aos poucos e o saldo devedor diminui. Para saber o custo financeiro real, é preciso considerar as datas e a composição dos pagamentos, e é por isso que o CET existe.",
+        "ideiaPrincipal": "Nunca avalie crédito apenas por uma taxa anunciada ou por uma parcela aparentemente pequena.",
+        "minutos": 4,
+        "atencao": "Parcela pequena não é sinônimo de crédito barato: um prazo longo pode reduzir a parcela e, ao mesmo tempo, aumentar muito os juros totais.",
+        "quiz": [
+          {
+            "pergunta": "O que o Custo Efetivo Total (CET) reúne?",
+            "opcoes": [
+              "Juros, tarifas, seguros e outros encargos da operação",
+              "O valor do bem financiado",
+              "Apenas os impostos",
+              "Somente a taxa de juros nominal"
+            ],
+            "correta": 0,
+            "explicacao": "O CET agrega os encargos para facilitar a comparação do custo real de operações de crédito."
+          },
+          {
+            "pergunta": "Na amortização, o que acontece em geral quando o prazo do empréstimo é alongado, mantidas as demais condições?",
+            "opcoes": [
+              "O principal desaparece",
+              "Nada muda",
+              "A parcela sobe e os juros totais caem",
+              "A parcela cai e os juros totais aumentam"
+            ],
+            "correta": 3,
+            "explicacao": "Prazos maiores diminuem a parcela, mas a dívida permanece por mais tempo, gerando mais juros ao total."
+          },
+          {
+            "pergunta": "Qual das modalidades abaixo costuma ter, em geral, juros mais altos?",
+            "opcoes": [
+              "Crédito consignado",
+              "Financiamento com garantia",
+              "Todas têm juros idênticos",
+              "Cheque especial e rotativo do cartão"
+            ],
+            "correta": 3,
+            "explicacao": "Rotativo do cartão e cheque especial estão entre as modalidades mais caras do mercado."
+          }
+        ]
+      },
+      {
+        "id": "3.3",
+        "titulo": "Endividamento, inadimplência e renegociação",
+        "paragrafos": [
+          "Dever dinheiro não é, por si só, um problema. Muita gente financia a casa própria, o carro ou os estudos de forma planejada. A dívida se torna problema quando as parcelas comprometem as despesas essenciais ou ultrapassam a capacidade de pagamento. Nesta lição, vamos ver como reconhecer, organizar e resolver situações de endividamento.",
+          "Inadimplência é o descumprimento de uma obrigação no prazo combinado. Quando se atrasa um pagamento, podem incidir multa, juros de mora e correção, e o nome do devedor pode ser registrado em cadastros de proteção ao crédito, o que dificulta obter novos empréstimos. A dívida não desaparece com o tempo: ela continua a existir, e há prazos legais para cobrança, mas esses prazos e regras são específicos e não devem ser usados como estratégia sem orientação.",
+          "O primeiro passo para resolver dívidas é saber exatamente quanto se deve. Faça uma lista com cada dívida: credor, saldo atual, taxa de juros, parcela, data de vencimento, se há garantia (como o carro de um financiamento) e se há atraso. Muita gente se surpreende ao descobrir que o total é diferente do imaginado, para mais ou para menos. Também vale conferir contratos e cobranças, pois erros e cobranças indevidas acontecem.",
+          "Com o mapa em mãos, vem a priorização. Há duas abordagens populares. Na primeira, conhecida como \"avalanche\", você paga o mínimo de todas e usa o excedente para quitar a dívida de maior taxa de juros; do ponto de vista matemático, tende a gerar a maior economia. Na segunda, chamada \"bola de neve\", você quita primeiro a menor dívida em valor, ganhando motivação a cada dívida eliminada. Nenhum método é obrigatório, e nenhum substitui o cuidado essencial: preservar as despesas básicas, como moradia, alimentação, saúde e transporte, e não trocar uma dívida cara por outra ainda mais cara.",
+          "A renegociação pode ser uma saída. Ela consiste em acordar com o credor novas condições: prazo, taxa, desconto à vista, retirada de encargos. Antes de aceitar, compare o custo total das novas condições com o da dívida atual, verifique se a parcela cabe de fato no orçamento (renegociar uma dívida e voltar a atrasar é pior) e leia o contrato com atenção. Procure canais oficiais e desconfie de intermediários que cobram adiantado para \"limpar o nome\". Existem também iniciativas públicas e mutirões de renegociação, que vale conferir em canais oficiais.",
+          "Outra estratégia é trocar uma dívida cara por uma mais barata, como substituir o rotativo do cartão por um empréstimo com juros menores, ou usar o consignado, quando disponível. Isso só funciona se não houver criação de novas dívidas durante o processo. Por isso, o ajuste do orçamento é parte da solução: reduzir gastos, aumentar a renda quando possível e interromper o uso do crédito caro.",
+          "Por fim, dívidas costumam vir acompanhadas de estresse. Procurar ajuda cedo, falar com a família e buscar orientação em instituições confiáveis pode fazer diferença. O objetivo é recuperar o controle com um plano realista, e não apenas aliviar o aperto do mês."
+        ],
+        "exemplo": "Duas dívidas de R$ 1.000: uma com juros de 5% ao mês (cartão) e outra com juros de 1% ao mês (empréstimo pessoal). Se você tem R$ 200 sobrando e quer reduzir os juros, usar esse dinheiro na dívida de 5% ao mês tende a economizar mais, mantidas as demais condições, porque ela cresce mais rápido.",
+        "ideiaPrincipal": "Renegociar é comparar custo total, novas condições e capacidade real de cumprir o acordo.",
+        "minutos": 4,
+        "atencao": "Renegociar sem verificar se a nova parcela cabe no orçamento só adia o problema. Desconfie de quem cobra para \"limpar o nome\" antes de qualquer serviço.",
+        "quiz": [
+          {
+            "pergunta": "No método \"avalanche\", qual dívida é paga primeiro com o dinheiro extra?",
+            "opcoes": [
+              "A mais recente",
+              "A mais antiga",
+              "A menor em valor",
+              "A de maior taxa de juros"
+            ],
+            "correta": 3,
+            "explicacao": "A avalanche prioriza a dívida de maior taxa, o que tende a reduzir mais os juros totais."
+          },
+          {
+            "pergunta": "Antes de aceitar uma renegociação, o que é essencial verificar?",
+            "opcoes": [
+              "O custo total, as novas condições e se a parcela cabe de fato no orçamento",
+              "Apenas se a parcela é baixa",
+              "Somente se o credor é simpático",
+              "Se o prazo é infinito"
+            ],
+            "correta": 0,
+            "explicacao": "Comparar custo total e capacidade real de pagamento evita trocar um problema por outro."
+          },
+          {
+            "pergunta": "O que caracteriza a inadimplência?",
+            "opcoes": [
+              "Ter qualquer financiamento",
+              "Pagar uma dívida antecipadamente",
+              "Receber um empréstimo",
+              "Descumprir uma obrigação no prazo combinado"
+            ],
+            "correta": 3,
+            "explicacao": "Inadimplência é o não cumprimento do pagamento no prazo, e pode gerar encargos e restrições."
+          }
+        ]
+      },
+      {
+        "id": "3.4",
+        "titulo": "Bancos centrais, política monetária e taxas",
+        "paragrafos": [
+          "Notícias como \"Banco Central sobe a taxa de juros\" aparecem com frequência. Mas o que isso significa para o seu bolso? Nesta lição, vamos entender o que fazem os bancos centrais, como funciona a política monetária e por que a taxa que você paga em um empréstimo não é a mesma divulgada nessas notícias.",
+          "Um banco central é a autoridade responsável por assuntos ligados à moeda e ao sistema financeiro. Seus mandatos variam entre países, mas costumam incluir a estabilidade do poder de compra da moeda (controlar a inflação), a solidez e o bom funcionamento do sistema financeiro e, em alguns casos, apoio ao crescimento e ao emprego. No Brasil, o Banco Central emite cédulas e moedas, supervisiona instituições financeiras, administra o sistema de pagamentos (como o Pix) e conduz a política monetária.",
+          "Política monetária é o conjunto de ações do banco central para influenciar as condições de crédito e a inflação. O principal instrumento é a taxa básica de juros. No Brasil, é a Selic, definida a cada reunião do Comitê de Política Monetária (Copom). Quando o Copom aumenta a Selic, o crédito tende a ficar mais caro e as aplicações de renda fixa mais atrativas; isso tende a desestimular consumo e investimento e, com o tempo, a pressionar a inflação para baixo. Quando reduz a Selic, o movimento tende a ser o contrário. O banco central também usa outros instrumentos, como compulsórios (parte dos depósitos que os bancos precisam manter guardada) e operações no mercado de títulos.",
+          "É importante entender que a transmissão da política monetária não é mecânica nem imediata. Existe uma defasagem entre a mudança da taxa e seus efeitos na economia, que podem levar vários meses. Além disso, o resultado depende de expectativas (o que empresas e consumidores esperam da inflação), do cenário internacional, da situação fiscal do governo e de outros fatores. Por isso, economistas debatem constantemente a intensidade e o momento adequados de cada decisão.",
+          "Outro ponto fundamental: a Selic não é a taxa que você paga. Ela é uma referência para operações de curto prazo entre instituições. A taxa de um empréstimo pessoal, de um financiamento ou do cartão de crédito inclui o custo de captação do banco, o risco de calote, as despesas operacionais, os tributos, a concorrência e a margem de lucro. Por isso, mesmo com uma Selic moderada, as taxas ao consumidor podem ser muito maiores, principalmente em modalidades sem garantia.",
+          "Resumindo as diferenças: a taxa básica é uma decisão de política monetária; a inflação observada é o resultado do aumento de preços medido por índices; e a taxa cobrada ao consumidor é um preço de mercado que depende de vários fatores. Confundir esses três conceitos leva a conclusões erradas, como achar que uma queda da Selic reduz automaticamente os juros do seu cartão, ou que juros altos sempre derrubam a inflação rapidamente.",
+          "Para suas decisões pessoais, o mais prático é acompanhar o cenário sem tentar adivinhar o futuro. Em períodos de juros altos, vale priorizar quitar dívidas caras e avaliar aplicações de renda fixa; em períodos de juros mais baixos, vale reavaliar financiamentos e renegociar, quando possível."
+        ],
+        "exemplo": "Se o Banco Central eleva a taxa básica, algumas aplicações de renda fixa tendem a pagar mais, e financiamentos novos podem ficar mais caros. O efeito final para você depende do tipo de contrato (taxa fixa ou variável), do prazo, das expectativas e de outras condições do mercado.",
+        "ideiaPrincipal": "Taxa básica, inflação observada e taxa cobrada ao consumidor são variáveis distintas.",
+        "minutos": 4,
+        "atencao": "Não confunda a Selic com a taxa do seu cartão ou empréstimo: a Selic é referência de política monetária; a taxa ao consumidor inclui risco, custos, tributos e margem.",
+        "quiz": [
+          {
+            "pergunta": "Qual é a taxa básica de juros da economia brasileira?",
+            "opcoes": [
+              "TR",
+              "Selic",
+              "CDI",
+              "IPCA"
+            ],
+            "correta": 1,
+            "explicacao": "A Selic é a taxa básica de juros, definida pelo Copom do Banco Central."
+          },
+          {
+            "pergunta": "Quando o Banco Central aumenta a Selic, o que tende a acontecer com o crédito?",
+            "opcoes": [
+              "Deixa de existir",
+              "Não é afetado",
+              "Fica mais barato",
+              "Tende a ficar mais caro"
+            ],
+            "correta": 3,
+            "explicacao": "Juros básicos mais altos tendem a encarecer o crédito e a estimular a renda fixa."
+          },
+          {
+            "pergunta": "Por que a taxa de um empréstimo pessoal é maior do que a Selic?",
+            "opcoes": [
+              "Porque a Selic é a mesma para todos",
+              "Porque o banco central cobra juros dos clientes",
+              "Porque inclui risco de crédito, custos, tributos, concorrência e margem",
+              "Porque empréstimos não têm risco"
+            ],
+            "correta": 2,
+            "explicacao": "A taxa ao consumidor reflete diversos componentes além da taxa básica."
+          }
+        ]
+      },
+      {
+        "id": "3.5",
+        "titulo": "PIB, produção, produtividade e emprego",
+        "paragrafos": [
+          "Telejornais dizem que \"a economia cresceu 0,5% no trimestre\" ou que \"o PIB brasileiro é o maior da América Latina\". Para entender essas manchetes, é preciso saber o que é o PIB, o que ele mede e o que não mede.",
+          "O Produto Interno Bruto (PIB) mede o valor agregado da produção de bens e serviços finais realizada dentro de um território, em determinado período. \"Finais\" significa que se contam apenas bens e serviços destinados ao consumo, ao investimento ou à exportação, para não contar duas vezes os insumos usados na produção. Imagine o pão: conta-se o pão vendido, e não também a farinha usada para fazê-lo.",
+          "Uma forma de olhar o PIB é pela ótica da despesa: PIB = consumo das famílias + investimento + gastos do governo + exportações − importações. O investimento, nesse contexto, significa a compra de máquinas, construções e equipamentos pelas empresas, e não aplicações financeiras. As importações são subtraídas porque estão incluídas no consumo e no investimento, mas não foram produzidas no território. Essa conta é contábil: mostra de onde vem a demanda pelo que foi produzido, sem julgar se determinada parcela é boa ou ruim.",
+          "Há ainda a distinção entre PIB nominal e PIB real. O nominal é calculado com preços correntes; se os preços sobem, o PIB nominal sobe mesmo que se produza a mesma quantidade. O PIB real ajusta os valores pela variação de preços para aproximar a mudança na quantidade produzida. Por isso, ao falar em crescimento econômico, utiliza-se o PIB real. O PIB per capita divide o PIB pela população, dando uma ideia aproximada do valor produzido por pessoa, mas não do que cada pessoa realmente recebe.",
+          "Outro conceito importante é a produtividade: a relação entre o que se produz e os recursos usados (horas de trabalho, capital, energia). Países e empresas que aumentam a produtividade conseguem produzir mais com os mesmos recursos, o que, ao longo do tempo, está associado ao aumento de renda e do padrão de vida. Já o emprego e o desemprego dependem de fatores como a atividade econômica, a demografia, a qualificação dos trabalhadores e as regras do mercado de trabalho.",
+          "Cuidado com o que o PIB não mede bem. Ele não mostra como a renda é distribuída entre as pessoas, não inclui a maior parte do trabalho doméstico e voluntário não remunerado, não desconta o desgaste do meio ambiente e não capta diretamente aspectos como saúde, segurança, tempo livre e satisfação com a vida. Por isso, pesquisadores usam outros indicadores em conjunto, como renda per capita, índices de desigualdade e indicadores de desenvolvimento humano.",
+          "Para o seu dia a dia, essa lição ensina a ler notícias com mais cuidado. Pergunte: o número é nominal ou real? É do trimestre ou do ano? Compara com qual período? Um PIB que cresce não significa automaticamente que sua renda ou a de todos cresceu."
+        ],
+        "exemplo": "Uma economia produz 100 unidades a R$ 10 em um ano, e 100 unidades a R$ 12 no ano seguinte. O PIB nominal passa de R$ 1.000 para R$ 1.200, alta de 20%. Mas a quantidade produzida é a mesma. Nesse exemplo simplificado, o crescimento real é zero: o aumento foi só de preços.",
+        "ideiaPrincipal": "PIB é uma medida importante da atividade, mas não é sinônimo de bem-estar.",
+        "minutos": 4,
+        "atencao": "PIB maior não significa que todas as pessoas estão melhores: ele não mede distribuição de renda, trabalho não remunerado nem a saúde do meio ambiente.",
+        "quiz": [
+          {
+            "pergunta": "Por que o PIB conta apenas bens e serviços finais?",
+            "opcoes": [
+              "Porque bens finais são mais caros",
+              "Porque insumos não existem",
+              "Por tradição, sem razão",
+              "Para não contar duas vezes o mesmo valor"
+            ],
+            "correta": 3,
+            "explicacao": "Contar apenas os bens finais evita dupla contagem dos insumos usados na produção."
+          },
+          {
+            "pergunta": "O PIB real difere do nominal porque:",
+            "opcoes": [
+              "Inclui só exportações",
+              "Exclui o consumo",
+              "Ajusta os valores pela variação de preços",
+              "Usa preços correntes"
+            ],
+            "correta": 2,
+            "explicacao": "O PIB real desconta o efeito dos preços para aproximar a variação na quantidade produzida."
+          },
+          {
+            "pergunta": "Qual destes aspectos o PIB não mede bem?",
+            "opcoes": [
+              "Exportações",
+              "Gastos do governo",
+              "Distribuição de renda e trabalho doméstico não remunerado",
+              "Valor da produção de bens finais"
+            ],
+            "correta": 2,
+            "explicacao": "Distribuição de renda, trabalho não remunerado e bem-estar não são captados diretamente pelo PIB."
+          }
+        ]
+      },
+      {
+        "id": "3.6",
+        "titulo": "Ciclos econômicos, câmbio e comércio internacional",
+        "paragrafos": [
+          "A economia não cresce em linha reta. Há períodos de aceleração e de desaceleração, às vezes com crises. Além disso, o preço do dólar afeta desde a viagem ao exterior até o preço do pão. Nesta lição, você vai conhecer os ciclos econômicos, a taxa de câmbio e noções básicas do comércio internacional.",
+          "Os ciclos econômicos são as oscilações da atividade econômica ao longo do tempo. A atividade pode acelerar ou desacelerar por vários motivos: choques de oferta (como uma quebra de safra ou a alta do petróleo), mudanças na demanda, condições de crédito, confiança de consumidores e empresas, inovações tecnológicas e decisões de política econômica. Uma recessão é um período de contração relevante da atividade, com queda de produção, renda e emprego. Os critérios para declarar uma recessão variam entre países e instituições, e a regra popular de \"dois trimestres seguidos de queda do PIB\" é uma aproximação, não uma definição universal.",
+          "A taxa de câmbio é o preço de uma moeda em termos de outra. Se o dólar custa R$ 5,00, cada dólar vale cinco reais. Quando o dólar sobe para R$ 5,50, dizemos que o real se desvalorizou (ou se depreciou) em relação ao dólar; se cair, o real se valorizou. A taxa de câmbio é influenciada pelo comércio exterior, pelos fluxos de investimento, pelas diferenças de taxas de juros entre países, pela confiança e por expectativas.",
+          "A desvalorização do real tem efeitos variados. Produtos e serviços importados ficam mais caros em reais, bem como insumos importados usados na produção local, o que pode pressionar a inflação. Por outro lado, produtos brasileiros ficam mais baratos para quem compra em dólar, o que pode favorecer exportadores. Mas exportadores também podem usar insumos importados e enfrentar custos maiores. Dívidas em moeda estrangeira ficam mais pesadas em reais. Já a valorização do real tende a ter efeitos opostos. Por isso, não existe um câmbio \"bom\" para todos: há quem ganhe e quem perca em cada movimento.",
+          "O comércio internacional permite que países se especializem no que produzem com menor custo relativo e troquem o excedente. A ideia de vantagem comparativa explica por que o comércio pode beneficiar as duas partes, mesmo quando um país é melhor em tudo. Os ganhos potenciais incluem preços menores, maior variedade de produtos, acesso a tecnologia e escala de produção. Mas há também custos de ajuste: setores que perdem competitividade podem fechar vagas, e regiões e trabalhadores podem precisar de apoio para se readaptar. Barreiras, tarifas, acordos comerciais e questões geopolíticas influenciam esses resultados.",
+          "Ao ler indicadores macroeconômicos (PIB, desemprego, inflação, câmbio, juros), lembre-se de que eles se influenciam mutuamente e que relações de causa e efeito raramente são simples. Um mesmo indicador pode ter explicações diferentes, e efeitos podem aparecer com atraso. Desconfie de explicações simples demais para fenômenos complexos.",
+          "Para finanças pessoais, o impacto direto aparece em compras internacionais, viagens, preços de produtos importados e investimentos atrelados ao exterior. Entender esses mecanismos ajuda a interpretar notícias com calma e a evitar decisões precipitadas."
+        ],
+        "exemplo": "Se 1 dólar passa de R$ 5,00 para R$ 5,50, uma compra internacional de US$ 100 sobe de R$ 500 para R$ 550, antes de tarifas e impostos. Isso é uma desvalorização do real frente ao dólar (alta de 10% no preço do dólar). Já um exportador que recebe US$ 100 passa a receber R$ 550 em vez de R$ 500, mas se pagou insumos importados, seu custo também pode ter subido.",
+        "ideiaPrincipal": "Indicadores macroeconômicos exigem contexto: relações causais dependem de múltiplas variáveis.",
+        "minutos": 4,
+        "atencao": "Não existe câmbio \"bom\" ou \"ruim\" para todos: dólar alto ajuda alguns exportadores e prejudica importadores e quem tem dívidas em dólar.",
+        "quiz": [
+          {
+            "pergunta": "O dólar passou de R$ 5,00 para R$ 5,50. O que aconteceu com o real?",
+            "opcoes": [
+              "Permaneceu igual",
+              "Desvalorizou-se frente ao dólar",
+              "Deixou de existir",
+              "Valorizou-se frente ao dólar"
+            ],
+            "correta": 1,
+            "explicacao": "Mais reais para comprar um dólar significam que o real perdeu valor frente a ele."
+          },
+          {
+            "pergunta": "Qual é um efeito possível da desvalorização do real?",
+            "opcoes": [
+              "Produtos importados tendem a ficar mais caros em reais",
+              "Todos os preços caem",
+              "Dívidas em dólar diminuem em reais",
+              "As exportações deixam de existir"
+            ],
+            "correta": 0,
+            "explicacao": "Com o dólar mais caro, importados e dívidas em dólar pesam mais em reais."
+          },
+          {
+            "pergunta": "O que é uma recessão?",
+            "opcoes": [
+              "Uma queda do dólar",
+              "Um aumento temporário dos preços",
+              "Um período de contração relevante da atividade econômica",
+              "Um tipo de imposto"
+            ],
+            "correta": 2,
+            "explicacao": "Recessões são períodos de queda relevante da atividade, com impacto em produção, renda e emprego."
+          }
+        ]
+      }
+    ],
+    "imagem": "img/m3",
+    "avisoEducativo": false,
+    "alt": "Prédio de banco com colunas, globo terrestre e setas de entrada e saída de dinheiro."
+  },
+  {
+    "id": "m4",
+    "ordem": 4,
+    "titulo": "Investimentos e construção de patrimônio",
+    "resumo": "Comparar instrumentos e avaliar objetivos, riscos, custos e prazos.",
+    "meta": "Comparar investimentos segundo objetivos, prazos, riscos, custos e transparência.",
+    "revisao": "O estudante deve explicar os seis conceitos centrais sem consultar o texto, acertar ao menos 80% das perguntas dos quizzes e identificar uma limitação de algum exemplo simplificado. Critério sugerido de domínio: 80% de acertos; a lição permanece disponível para revisão.",
+    "licoes": [
+      {
+        "id": "4.1",
+        "titulo": "Por que investir? Metas, horizonte e perfil",
+        "paragrafos": [
+          "Guardar dinheiro e investir dinheiro são coisas parecidas, mas não iguais. Quem guarda busca principalmente segurança e disponibilidade. Quem investe destina recursos a ativos com expectativa de retorno no futuro, aceitando algum grau de incerteza em troca dessa possibilidade. A palavra-chave é incerteza: nenhum investimento tem retorno garantido de modo absoluto, mesmo aqueles considerados muito seguros têm algum tipo de risco.",
+          "Por que investir, então? Principalmente porque, como vimos, o dinheiro parado perde poder de compra com a inflação, e porque os objetivos de médio e longo prazo, como comprar um imóvel, financiar estudos ou se aposentar com tranquilidade, raramente são alcançados apenas guardando. Investir é uma forma de tentar fazer o dinheiro trabalhar a seu favor, usando o tempo e os juros compostos.",
+          "Antes de olhar produtos, é preciso olhar para você. Seis perguntas ajudam a organizar o raciocínio. Qual é o objetivo (aposentadoria, viagem, entrada de um imóvel, reserva)? Qual é o prazo (quando vou precisar do dinheiro)? Qual a necessidade de liquidez (posso precisar sacar antes)? Qual o meu conhecimento sobre o produto? Qual a minha tolerância a perdas, ou seja, como reagiria se o valor caísse 10% ou 20%? E qual a minha capacidade financeira de suportar perdas sem comprometer despesas essenciais?",
+          "O prazo é decisivo. Dinheiro de que se precisa em três meses, como o pagamento de um curso, exige alta previsibilidade e liquidez: não é um bom momento para correr riscos de oscilação. Já recursos destinados à aposentadoria em 25 anos têm horizonte longo, o que permite avaliar produtos com mais variação ao longo do caminho, desde que dentro da tolerância e da situação pessoal. A regra geral é: quanto menor o prazo, maior a necessidade de segurança e liquidez.",
+          "Risco e retorno esperado costumam estar relacionados: para ter a possibilidade de ganhar mais, em geral é preciso aceitar mais incerteza. Mas atenção: maior risco não garante maior ganho. Muitos investimentos de risco alto terminam em perda. O que existe é uma compensação esperada, não uma garantia. Além disso, o risco não é apenas a oscilação de preços: inclui o risco de o emissor não pagar, de não conseguir vender na hora que precisa e de a inflação corroer o resultado.",
+          "Em decisões prudentes, também entram os custos (taxas e tarifas), a tributação, a concentração (colocar tudo em um único ativo) e o risco de ser obrigado a vender em um momento desfavorável. Um perfil de risco, aquele questionário que bancos e corretoras aplicam, é um guia útil, mas não uma licença para ignorar objetivos ou comprometer despesas essenciais. Uma pessoa com perfil arrojado ainda deve ter reserva de emergência.",
+          "A ordem de prioridades recomendada na maioria dos materiais de educação financeira é: organizar o orçamento, quitar dívidas caras, formar a reserva de emergência e só então direcionar recursos para investimentos de prazo mais longo. Isso não é obrigatório em todos os casos, mas protege contra o erro comum de investir em algo arriscado e precisar resgatar na hora errada."
+        ],
+        "exemplo": "Dinheiro que será usado para pagar um curso em três meses precisa de alta previsibilidade e liquidez. Já recursos para aposentadoria em 25 anos admitem outra avaliação de risco e diversificação, de acordo com a situação pessoal. O mesmo valor, com objetivos e prazos diferentes, pode pedir escolhas totalmente diferentes.",
+        "ideiaPrincipal": "Escolha de investimento começa pelo objetivo, pelo prazo e pelo risco, não pelo ranking do maior rendimento recente.",
+        "minutos": 4,
+        "atencao": "Não escolha investimentos pelo ranking de maior rendimento recente: rentabilidade passada não garante resultado futuro, e o risco costuma estar escondido no número.",
+        "quiz": [
+          {
+            "pergunta": "Qual é o primeiro passo ao pensar em investir?",
+            "opcoes": [
+              "Comprar o que um amigo comprou",
+              "Escolher o produto mais rentável do último ano",
+              "Definir objetivo, prazo, necessidade de liquidez e tolerância a perdas",
+              "Investir tudo em um só ativo"
+            ],
+            "correta": 2,
+            "explicacao": "Objetivos, prazos e perfil orientam a escolha; a rentabilidade recente é um critério fraco isoladamente."
+          },
+          {
+            "pergunta": "Dinheiro que será necessário em três meses deve priorizar:",
+            "opcoes": [
+              "Ativos de baixa liquidez",
+              "Alta volatilidade",
+              "O maior risco possível",
+              "Previsibilidade e liquidez"
+            ],
+            "correta": 3,
+            "explicacao": "Quanto menor o prazo, maior a importância de segurança e disponibilidade."
+          },
+          {
+            "pergunta": "Sobre risco e retorno, é correto afirmar:",
+            "opcoes": [
+              "Maior risco garante maior retorno",
+              "Maior risco pode vir com expectativa maior de retorno, mas sem garantia",
+              "Risco e retorno não têm relação",
+              "Investimentos sem risco não existem em nenhum grau"
+            ],
+            "correta": 1,
+            "explicacao": "A relação é de compensação esperada, e não de garantia de ganho."
+          }
+        ]
+      },
+      {
+        "id": "4.2",
+        "titulo": "Renda fixa, títulos públicos e privados",
+        "paragrafos": [
+          "Quando uma pessoa começa a investir, geralmente o primeiro contato é com a renda fixa. O nome vem do fato de que as regras de remuneração são definidas no contrato ou título, e não de que o retorno seja sempre igual ou garantido. Compreender essa distinção é a chave para usar bem essa categoria.",
+          "Um título de renda fixa é, na prática, um empréstimo que você faz a um emissor (o governo, um banco ou uma empresa), que se compromete a devolver o valor com remuneração em determinada data. A remuneração pode ser prefixada (a taxa é definida no momento da compra, por exemplo, 12% ao ano), pós-fixada (acompanha um indicador, como a Selic ou o CDI) ou indexada à inflação (paga a variação de um índice como o IPCA mais uma taxa fixa). Cada estrutura se comporta de forma diferente dependendo do cenário.",
+          "No Brasil, os exemplos mais conhecidos incluem os títulos públicos federais, vendidos no programa Tesouro Direto (Tesouro Selic, Tesouro Prefixado e Tesouro IPCA+) e títulos privados, como o CDB (Certificado de Depósito Bancário), a LCI (Letra de Crédito Imobiliário) e a LCA (Letra de Crédito do Agronegócio), emitidos por instituições financeiras. Cada um tem emissor, risco, prazo, liquidez e tributação próprios. Por exemplo, o Imposto de Renda sobre rendimentos de CDB e títulos públicos segue uma tabela regressiva, com alíquotas que diminuem quanto maior o prazo da aplicação (de 22,5% para até 180 dias a 15% acima de 720 dias), enquanto LCI e LCA para pessoas físicas costumam ter isenção, nas regras atuais. Essas regras podem mudar, e por isso é preciso conferir sempre a fonte oficial atualizada.",
+          "Atenção a um equívoco comum: renda fixa não significa retorno invariável em qualquer data. Se você mantém o título até o vencimento, recebe o que foi contratado, desde que o emissor pague. Mas, se vender antes, o preço de venda depende das taxas do mercado naquele momento. Esse fenômeno é chamado de marcação a mercado. Quando as taxas de juros sobem, os preços dos títulos prefixados caem; quando as taxas caem, os preços sobem. Quem precisa vender antes do prazo pode ter perdas, mesmo em um título considerado seguro.",
+          "Além do risco de preço, existem outros riscos. O risco de crédito é a chance de o emissor não pagar: é considerado menor para o governo federal e varia entre bancos e empresas. O risco de liquidez é a dificuldade de vender antes do vencimento; alguns títulos só permitem resgate no final do prazo. O risco de reinvestimento ocorre quando, no vencimento, as taxas disponíveis para reaplicar são menores. E o risco de inflação aparece quando o rendimento fica abaixo do aumento de preços.",
+          "O Fundo Garantidor de Créditos (FGC) protege, até um limite por CPF e por instituição, depósitos e alguns produtos como CDB, LCI e LCA. Mas a cobertura tem regras, limites e exceções, e não vale para títulos públicos (que têm outro tipo de risco, o do próprio governo). Antes de investir, confirme na fonte oficial vigente se o produto é coberto e até que valor.",
+          "Na hora de comparar produtos, observe: o indexador (prefixado, pós-fixado ou inflação), o prazo, a liquidez (pode resgatar quando?), o emissor, a tributação e a rentabilidade líquida. Um CDB que paga mais, mas só permite resgate daqui a cinco anos, pode não servir para a sua reserva de emergência."
+        ],
+        "exemplo": "Um título prefixado promete pagamentos definidos no futuro. Se, depois da compra, as taxas exigidas pelo mercado aumentarem, o valor presente desses pagamentos tende a cair, e o preço do título também. Quem vender antes do vencimento pode realizar uma perda, mesmo que os pagamentos contratados não tenham mudado.",
+        "ideiaPrincipal": "Taxas, garantias e tratamento tributário mudam: confira sempre as regras atualizadas nas fontes oficiais.",
+        "minutos": 4,
+        "atencao": "Renda fixa não é sinônimo de risco zero nem de retorno garantido em qualquer data. Confira sempre as regras de garantia e tributação na fonte oficial, pois podem mudar.",
+        "quiz": [
+          {
+            "pergunta": "O que significa uma remuneração prefixada?",
+            "opcoes": [
+              "A taxa muda todo dia",
+              "A taxa é definida no momento da compra",
+              "O retorno é sempre garantido contra qualquer risco",
+              "Acompanha a inflação"
+            ],
+            "correta": 1,
+            "explicacao": "No prefixado, a taxa é conhecida na contratação; o risco está em vender antes do vencimento ou no emissor."
+          },
+          {
+            "pergunta": "O que é marcação a mercado?",
+            "opcoes": [
+              "Uma tarifa bancária",
+              "A variação de preço de um título negociável conforme as taxas do mercado",
+              "O pagamento antecipado de juros",
+              "Um tipo de imposto"
+            ],
+            "correta": 1,
+            "explicacao": "Antes do vencimento, o preço de um título negociável acompanha as taxas do mercado, podendo subir ou cair."
+          },
+          {
+            "pergunta": "Sobre o FGC, é correto afirmar:",
+            "opcoes": [
+              "Protege certos produtos até um limite por CPF e instituição, com regras específicas",
+              "Cobre ações e fundos de ações",
+              "Cobre títulos públicos",
+              "Cobre qualquer valor, sem limite"
+            ],
+            "correta": 0,
+            "explicacao": "O FGC tem limites e regras; vale verificar na fonte oficial se o produto é coberto."
+          }
+        ]
+      },
+      {
+        "id": "4.3",
+        "titulo": "Ações e participação em empresas",
+        "paragrafos": [
+          "Ações aparecem em filmes, notícias e conversas, muitas vezes associadas a enriquecimento rápido ou a perdas dramáticas. A realidade é menos glamourosa e mais interessante: ações são uma forma de participar do capital de empresas, com possibilidade de retorno e risco de perda, e exigem estudo e paciência.",
+          "Uma ação representa uma fração do capital social de uma companhia. Quem compra ações torna-se sócio da empresa na proporção da sua participação, ainda que pequena. O investidor pode obter retorno por duas vias principais: a distribuição de resultados, como dividendos e juros sobre capital próprio, quando a empresa decide distribuí-los, e a valorização do preço da ação, quando é vendida por mais do que foi comprada. Nenhuma dessas fontes é garantida. A empresa pode lucrar menos, não distribuir resultados ou ter prejuízo, e o preço pode cair.",
+          "O preço de uma ação em bolsa resulta da interação entre compradores e vendedores e reflete expectativas sobre lucros futuros, taxa de juros, riscos, perspectivas do setor, notícias e o humor do mercado. Por isso, os preços oscilam, às vezes bastante, em períodos curtos, mesmo sem mudanças reais na empresa. Essa oscilação é chamada de volatilidade. Quem investe em ações precisa estar preparado para ver o valor da carteira variar e não deve usar dinheiro que será necessário em curto prazo.",
+          "Ser acionista não significa receber todo mês uma fatia fixa das vendas. Empresas podem reinvestir o lucro para crescer, distribuir dividendos ou registrar prejuízo. Além disso, existem diferentes tipos de ação. As ordinárias costumam dar direito a voto nas assembleias; as preferenciais costumam ter prioridade na distribuição de resultados, mas, em geral, sem voto. Os direitos exatos dependem das regras da companhia e da legislação, por isso é preciso ler a documentação.",
+          "No Brasil, as ações são negociadas na bolsa de valores, a B3, por meio de corretoras. Há custos a considerar, como corretagem (quando existe), taxas da bolsa e imposto de renda sobre ganhos de capital, cujas regras variam conforme o tipo de operação e o valor negociado e devem ser conferidas na legislação atualizada. Há também o risco específico de cada empresa: gestão, concorrência, endividamento, mudanças regulatórias e outros fatores podem afetar os resultados.",
+          "É comum ouvir que a bolsa \"sempre sobe no longo prazo\", mas essa afirmação merece cuidado. Em muitos períodos e países, índices de ações tiveram retornos expressivos, e em outros passaram anos em queda ou estagnação. Ações individuais podem se desvalorizar de forma permanente, e empresas podem falir. Por isso, o prazo longo ajuda, mas não elimina o risco.",
+          "Para quem está começando, algumas ideias de prudência: não invista dinheiro que não pode perder; não compre apenas por dica de terceiros; estude a empresa e o setor; considere a diversificação (que veremos na próxima lição) e desconfie de promessas de ganhos rápidos."
+        ],
+        "exemplo": "Você compra dez ações a R$ 20 cada, investindo R$ 200. Mais tarde, o preço cai para R$ 18, e você vende, recebendo R$ 180, perda nominal de R$ 20 (10%), antes de custos e tributos. Se, durante o período, a empresa tivesse pago dividendos de R$ 1 por ação (R$ 10 no total), a perda total seria menor, de R$ 10.",
+        "ideiaPrincipal": "Participar do capital de uma empresa envolve incerteza e risco de perda.",
+        "minutos": 4,
+        "atencao": "Comprar ações não garante dividendos nem valorização. Resultados passados não prometem resultados futuros, e há risco de perder parte ou todo o capital aplicado.",
+        "quiz": [
+          {
+            "pergunta": "O que uma ação representa?",
+            "opcoes": [
+              "Uma fração do capital social da empresa",
+              "Um tipo de seguro",
+              "Um título do governo",
+              "Um empréstimo à empresa"
+            ],
+            "correta": 0,
+            "explicacao": "Ação é participação societária: o acionista é sócio da empresa na proporção do que possui."
+          },
+          {
+            "pergunta": "Você comprou 50 ações a R$ 10 e vendeu a R$ 9, sem outros custos ou dividendos. Qual foi o resultado?",
+            "opcoes": [
+              "Perda de R$ 50",
+              "Ganho de R$ 50",
+              "Perda de R$ 500",
+              "Ganho de R$ 450"
+            ],
+            "correta": 0,
+            "explicacao": "Investiu 50 × 10 = R$ 500 e recebeu 50 × 9 = R$ 450: perda de R$ 50."
+          },
+          {
+            "pergunta": "Qual afirmação sobre o retorno de uma ação está correta?",
+            "opcoes": [
+              "O retorno pode vir de dividendos e valorização, mas nenhum é garantido",
+              "Os dividendos são garantidos todos os meses",
+              "A ação nunca perde valor no longo prazo",
+              "O preço não oscila"
+            ],
+            "correta": 0,
+            "explicacao": "Dividendos e valorização são possibilidades; o acionista corre o risco de ter retorno menor ou perdas."
+          }
+        ]
+      },
+      {
+        "id": "4.4",
+        "titulo": "Fundos, ETFs e diversificação",
+        "paragrafos": [
+          "Muita gente tem receio de escolher ações ou títulos individualmente e prefere investir por meio de fundos. Eles podem ser uma solução prática, mas exigem os mesmos cuidados: comprar um fundo não elimina riscos, apenas muda a forma de acessá-los. Nesta lição você vai entender o que são fundos, ETFs e o que significa diversificar.",
+          "Um fundo de investimento reúne recursos de vários investidores (os cotistas) para aplicar em ativos de acordo com regras definidas em um regulamento. O patrimônio é dividido em cotas; quando você aplica, compra cotas, e o valor da cota varia conforme o desempenho dos ativos. Cada fundo tem um gestor, responsável por escolher os ativos, e um administrador, que cuida das obrigações legais. Há fundos de renda fixa, de ações, multimercados, imobiliários e muitos outros, com estratégias e riscos bem diferentes.",
+          "Os fundos cobram taxas que reduzem o retorno: a taxa de administração, cobrada sobre o patrimônio, e, em alguns casos, a taxa de performance, cobrada sobre o resultado acima de uma referência. Pode haver também taxa de entrada ou saída e regras de prazo para resgate (o dinheiro pode levar dias para chegar à conta). Taxas aparentemente pequenas, como 1% ao ano, acumulam efeito relevante ao longo de décadas. Por isso, compare custos antes de investir.",
+          "ETFs (Exchange Traded Funds) são fundos negociados em bolsa, como se fossem ações. Muitos acompanham um índice, como o Ibovespa, buscando replicar seu desempenho, o que costuma resultar em custos menores. Mas há também ETFs com outras estratégias, conforme a regulação. Ao comprar um ETF, você compra uma fração de uma cesta de ativos, com a conveniência de negociar pelo preço de mercado, mas ainda sujeito às oscilações do índice que ele acompanha.",
+          "Antes de aplicar em um fundo, examine: a política de investimento (o que ele pode comprar?), a concentração (em quantos ativos e emissores está investido?), a liquidez (quanto tempo leva para resgatar?), o histórico e a consistência da gestão (lembrando que o passado não garante o futuro), os custos e a documentação, em especial o regulamento e a lâmina de informações essenciais. Um nome atraente não substitui a leitura.",
+          "Diversificar significa evitar depender excessivamente de um único emissor, setor ou fator de risco. É a ideia popular de \"não colocar todos os ovos na mesma cesta\". Se sua carteira tem apenas ações de uma empresa, qualquer problema nela afeta tudo. Se tem ações de várias empresas, setores e países, o impacto de um problema isolado é menor. A diversificação reduz o risco específico (de um ativo ou setor), mas não elimina o risco sistêmico, aquele que afeta o mercado inteiro, como em uma crise global.",
+          "Um conceito relacionado é a correlação, que indica o quanto dois ativos se movem juntos. Dois ativos com nomes diferentes podem cair juntos em crises, caso dependam dos mesmos fatores. Diversificar de verdade envolve ativos que reagem de maneiras diferentes aos mesmos eventos, e não apenas ter muitos nomes na carteira. E lembre-se: diversificar demais, sem entender o que se tem, também pode ser ineficaz e caro."
+        ],
+        "exemplo": "Uma carteira só com ações de uma empresa depende muito do desempenho dela. Uma carteira com diversas empresas, de setores e países diferentes, reduz parte desse risco específico. Mesmo assim, se ocorrer uma crise global, muitas ações podem cair ao mesmo tempo: a diversificação protege de alguns riscos, não de todos.",
+        "ideiaPrincipal": "Diversificação administra riscos, não assegura lucro ou proteção total.",
+        "minutos": 4,
+        "atencao": "Fundo e ETF não são sinônimos de segurança: o risco depende dos ativos que a carteira contém. Sempre verifique custos, política de investimento e liquidez.",
+        "quiz": [
+          {
+            "pergunta": "O que é um ETF?",
+            "opcoes": [
+              "Uma ação preferencial",
+              "Um fundo negociado em bolsa, que pode acompanhar um índice",
+              "Um tipo de poupança",
+              "Um título do governo"
+            ],
+            "correta": 1,
+            "explicacao": "ETFs são fundos negociados em bolsa e muitos replicam índices."
+          },
+          {
+            "pergunta": "A diversificação, em geral, ajuda a:",
+            "opcoes": [
+              "Zerar custos",
+              "Garantir lucros",
+              "Eliminar todo risco",
+              "Reduzir o risco específico de depender de um único ativo ou setor"
+            ],
+            "correta": 3,
+            "explicacao": "Ela reduz riscos específicos, mas não protege de riscos que afetam o mercado todo."
+          },
+          {
+            "pergunta": "Por que a taxa de administração de um fundo é importante?",
+            "opcoes": [
+              "Porque não afeta o retorno",
+              "Porque aumenta o rendimento",
+              "Porque reduz o retorno do cotista e acumula efeito ao longo do tempo",
+              "Porque só existe em ações"
+            ],
+            "correta": 2,
+            "explicacao": "Taxas diminuem o retorno líquido e, com o tempo, podem fazer grande diferença."
+          }
+        ]
+      },
+      {
+        "id": "4.5",
+        "titulo": "Risco, liquidez, taxas e rentabilidade líquida",
+        "paragrafos": [
+          "Dois investimentos podem anunciar o mesmo percentual de rendimento e entregar resultados bem diferentes ao investidor. A razão é que o que importa é o que realmente sobra no bolso, depois de custos, impostos, perdas e inflação. Esta lição reúne os principais conceitos para comparar investimentos com mais clareza.",
+          "Comece pelos riscos. O risco de mercado é a possibilidade de que os preços dos ativos variem, para cima ou para baixo, por causa de fatores econômicos, políticos ou de expectativas. O risco de crédito é a chance de o emissor ou devedor não pagar o combinado. O risco de liquidez é a dificuldade de vender um ativo rapidamente sem aceitar desconto. O risco operacional é o de falhas em processos, sistemas, pessoas ou fraudes dentro das instituições. Há ainda o risco de inflação, quando o rendimento não acompanha o aumento de preços. Cada investimento combina esses riscos em proporções diferentes.",
+          "A liquidez merece atenção especial. Alguns investimentos permitem resgate no mesmo dia; outros, em alguns dias; outros, apenas no vencimento. Um título de longo prazo que paga mais, mas que só pode ser resgatado daqui a cinco anos, pode ser inadequado para uma reserva de emergência. A liquidez tem um valor, e muitas vezes o investidor \"paga\" por ela aceitando uma rentabilidade um pouco menor.",
+          "Agora, o retorno. A rentabilidade bruta é o rendimento antes de descontos. A rentabilidade líquida é o que sobra depois de taxas, tarifas e impostos. A rentabilidade real é a líquida ajustada pela inflação. Por exemplo, um investimento que rende 10% brutos em um ano pode ter 8,5% líquidos depois de impostos e taxas e, com inflação de 5%, um retorno real próximo de 3,3%. Se você compara apenas os números brutos, pode escolher mal.",
+          "Os custos aparentemente pequenos têm efeito material. Uma taxa de 1% ao ano sobre o patrimônio parece insignificante, mas, em 30 anos, pode reduzir o patrimônio final de modo substancial, porque o dinheiro pago em taxas deixa de render juros compostos. O mesmo vale para o imposto de renda: a tributação e o momento do resgate influenciam o resultado. Por isso, nos produtos de renda fixa, a alíquota regressiva favorece quem mantém por mais tempo.",
+          "Para comparar alternativas de forma justa, use premissas compatíveis: mesma moeda, mesmo prazo, mesmo tratamento de impostos e o mesmo conceito de taxa (por exemplo, não compare uma taxa mensal com uma anual sem converter). Também lembre que projeções e simulações são cenários condicionais a certas hipóteses, nunca promessas de resultado. O simulador do EducaFin, por exemplo, serve para aprender o mecanismo e não para prever ganhos.",
+          "A pergunta final de qualquer comparação é: o retorno líquido compensa o risco, o prazo e a falta de liquidez que estou assumindo, para o meu objetivo? Um investimento só é bom ou ruim em relação ao que você precisa dele."
+        ],
+        "exemplo": "Um investimento sobe 8% antes de custos, mas cobra 1% de taxa sobre o capital. De modo aproximado, o resultado fica perto de 7%, e a conta exata depende de quando e como a taxa é cobrada. Se houver imposto e inflação, o retorno líquido real pode ser bem menor, e talvez até negativo em cenários de inflação alta.",
+        "ideiaPrincipal": "O retorno relevante é o que sobra ao investidor, ajustado ao risco e ao objetivo.",
+        "minutos": 4,
+        "atencao": "Rentabilidade anunciada não é rendimento líquido. Compare sempre depois de taxas, impostos e inflação, com o mesmo prazo e a mesma base de cálculo.",
+        "quiz": [
+          {
+            "pergunta": "O que é risco de liquidez?",
+            "opcoes": [
+              "Variação do dólar",
+              "Dificuldade de vender o ativo rapidamente sem desconto relevante",
+              "Chance de o emissor não pagar",
+              "Aumento do imposto"
+            ],
+            "correta": 1,
+            "explicacao": "É a dificuldade de transformar o ativo em dinheiro quando necessário, sem aceitar perda relevante."
+          },
+          {
+            "pergunta": "Qual é a diferença entre rentabilidade bruta e líquida?",
+            "opcoes": [
+              "A líquida só vale para ações",
+              "A bruta é sempre menor",
+              "A líquida considera taxas e impostos descontados",
+              "São sempre iguais"
+            ],
+            "correta": 2,
+            "explicacao": "A rentabilidade líquida é o que sobra depois de custos e tributos."
+          },
+          {
+            "pergunta": "Por que compara-se investimentos usando o mesmo prazo e a mesma base de taxa?",
+            "opcoes": [
+              "Para complicar o cálculo",
+              "Porque a lei exige",
+              "Porque o prazo não importa",
+              "Para que a comparação seja justa e não distorcida"
+            ],
+            "correta": 3,
+            "explicacao": "Comparar taxas de períodos diferentes ou com tratamento de impostos distintos leva a conclusões enganosas."
+          }
+        ]
+      },
+      {
+        "id": "4.6",
+        "titulo": "Fraudes, comportamento e tomada de decisão",
+        "paragrafos": [
+          "Infelizmente, onde há dinheiro e esperança, também há golpistas. Fraudes financeiras atingem pessoas de todos os níveis de renda e escolaridade, e se tornaram mais sofisticadas com a internet, as redes sociais e aplicativos de mensagens. Reconhecer sinais de alerta é uma das habilidades mais valiosas da educação financeira.",
+          "O sinal mais conhecido é a promessa de retorno extraordinário, garantido e sem risco. Se alguém promete ganhos muito acima dos praticados pelo mercado, de forma garantida, a combinação é, por si só, um alerta: em mercados legítimos, retornos maiores costumam vir acompanhados de riscos maiores. Outros sinais incluem urgência (\"só hoje\", \"últimas vagas\"), pedido de depósito em conta de terceiros ou de pessoa física, falta de informações claras sobre o responsável e a empresa, comprovação do tipo \"veja quanto meus amigos ganharam\", pressão para trazer novos investidores (esquemas de pirâmide) e plataformas sem autorização ou supervisão adequada.",
+          "As fraudes assumem muitas formas: falsa identidade de gerentes, de influenciadores e até de autoridades; clonagem de sites e perfis de instituições reais; manipulação de informações para inflar preços de ativos; esquemas de recrutamento em que os ganhos dependem de novos participantes; e supostas \"consultorias\" que vendem sinais infalíveis. Também crescem as apostas on-line e jogos de azar promovidos como \"investimento\", cujas probabilidades são, por desenho, desfavoráveis ao apostador no longo prazo.",
+          "Antes de contratar qualquer produto, faça a verificação independente: confirme se a instituição e o profissional são autorizados pelos órgãos competentes, como o Banco Central e a Comissão de Valores Mobiliários (CVM), consultando os canais oficiais, e não os links enviados por quem está oferecendo; procure o nome da empresa junto com a palavra \"reclamações\"; leia a documentação, os custos e as condições de resgate; desconfie de qualquer produto que você não consiga explicar com suas palavras. Em caso de dúvida, converse com alguém de confiança e dê tempo à decisão.",
+          "A segunda parte da lição é sobre nós mesmos. Mesmo sem fraudes, tomamos decisões financeiras influenciadas por vieses cognitivos, atalhos mentais que nos levam a erros previsíveis. O excesso de confiança nos faz achar que sabemos mais do que sabemos. A aversão à perda faz a dor de perder pesar mais do que o prazer de ganhar o mesmo valor, o que leva muita gente a segurar um investimento ruim por não querer \"realizar o prejuízo\". O efeito manada nos leva a comprar o que todos estão comprando. A ancoragem faz um número inicial, como o preço pago, influenciar demais as decisões seguintes. E o viés de recência nos leva a achar que o que aconteceu recentemente vai continuar acontecendo.",
+          "Não dá para eliminar vieses, mas dá para reduzir seu efeito com processos: definir antes o objetivo e a estratégia; escrever a razão de cada decisão; esperar um tempo antes de decisões importantes; definir regras de quando comprar, vender e rebalancear; e revisar periodicamente, em vez de reagir a cada notícia. A emoção é a pior conselheira nos extremos, tanto na euforia quanto no pânico.",
+          "Se você foi vítima de uma fraude, aja rapidamente: contate o banco ou a instituição, registre boletim de ocorrência, guarde provas (conversas, comprovantes) e procure os órgãos de defesa do consumidor e os reguladores. E lembre-se: ninguém está imune, e relatar ajuda a proteger outras pessoas."
+        ],
+        "exemplo": "Uma proposta promete 5% ao mês de forma garantida e exige transferência imediata para a conta de uma pessoa física. Mesmo sem ter certeza de que é fraude, a combinação de urgência, garantia de retorno elevado e pagamento a terceiros é um sinal forte de alerta: antes de qualquer transferência, é preciso verificar de modo independente a identidade e a autorização de quem oferece.",
+        "ideiaPrincipal": "Não existe método legítimo que transforme investimento arriscado em lucro garantido.",
+        "minutos": 4,
+        "atencao": "Não existe método legítimo que transforme investimento arriscado em lucro garantido. Se parece bom demais para ser verdade, desconfie e verifique pelos canais oficiais.",
+        "quiz": [
+          {
+            "pergunta": "Qual combinação é um forte sinal de alerta para fraude?",
+            "opcoes": [
+              "Documentação clara e autorizada",
+              "Taxa informada com transparência",
+              "Retorno alto e garantido, urgência e pagamento a terceiros",
+              "Instituição regulada"
+            ],
+            "correta": 2,
+            "explicacao": "Promessas de ganho alto e sem risco, somadas a urgência e pagamentos a terceiros, são sinais clássicos de golpe."
+          },
+          {
+            "pergunta": "O que é aversão à perda?",
+            "opcoes": [
+              "Evitar bancos",
+              "Sentir mais a dor de perder do que o prazer de ganhar o mesmo valor",
+              "Gostar de perder",
+              "Preferir sempre renda variável"
+            ],
+            "correta": 1,
+            "explicacao": "A aversão à perda pode levar a decisões como manter um mau investimento só para não admitir o prejuízo."
+          },
+          {
+            "pergunta": "Qual é uma boa prática antes de contratar um investimento?",
+            "opcoes": [
+              "Decidir rapidamente para aproveitar a oferta",
+              "Confiar apenas na indicação de um conhecido",
+              "Verificar de forma independente a autorização da instituição e ler as condições",
+              "Investir tudo de uma vez"
+            ],
+            "correta": 2,
+            "explicacao": "A verificação independente em canais oficiais reduz bastante o risco de fraude."
+          }
+        ]
+      }
+    ],
+    "imagem": "img/m4",
+    "avisoEducativo": true,
+    "alt": "Planta crescendo em vaso de moedas, gráfico de barras crescente e ampulheta, símbolos do investimento no longo prazo."
+  },
+  {
+    "id": "m5",
+    "ordem": 5,
+    "titulo": "Economia, mercados e finanças avançadas",
+    "resumo": "Modelos de avaliação, portfólios, proteção e limites das previsões.",
+    "meta": "Aplicar ferramentas de avaliação e reconhecer limites de modelos econômicos.",
+    "revisao": "O estudante deve explicar os seis conceitos centrais sem consultar o texto, acertar ao menos 80% das perguntas dos quizzes e identificar uma limitação de algum exemplo simplificado. Critério sugerido de domínio: 80% de acertos; a lição permanece disponível para revisão.",
+    "licoes": [
+      {
+        "id": "5.1",
+        "titulo": "Valor do dinheiro no tempo e valor presente",
+        "paragrafos": [
+          "Se alguém lhe oferecesse R$ 1.000 hoje ou R$ 1.000 daqui a um ano, qual você escolheria? Quase todos escolhem hoje. O motivo não é só impaciência: dinheiro hoje pode ser usado, investido, gasto ou protegido da inflação; dinheiro prometido para o futuro envolve espera e incerteza. Esse raciocínio é o princípio do valor do dinheiro no tempo, a base de toda a matemática financeira avançada.",
+          "Já vimos que, com juros compostos, um valor de hoje cresce no futuro: VF = VP × (1 + i)^n. Agora olhamos no sentido inverso. Quanto vale hoje um pagamento que só será recebido no futuro? A resposta é o valor presente (VP), calculado trazendo o valor futuro para hoje com uma taxa de desconto: VP = VF ÷ (1 + i)^n, em que VF é o valor futuro, i é a taxa por período e n o número de períodos. Descontar é o oposto de capitalizar.",
+          "Veja o efeito da taxa. Receber R$ 1.100 daqui a um ano, com taxa de desconto de 10% ao ano, equivale a R$ 1.000 hoje (1.100 ÷ 1,10). Se a taxa exigida for de 20% ao ano, o valor presente cai para cerca de R$ 916,67 (1.100 ÷ 1,20). O mesmo pagamento futuro vale menos quando a taxa de desconto é maior. A taxa funciona como um \"preço do tempo e do risco\": quanto mais alternativas rentáveis você tem, ou quanto mais incerto é o recebimento, maior a taxa e menor o valor presente.",
+          "Quando há vários pagamentos, calcula-se o valor presente de cada um e somam-se os resultados. Um financiamento com parcelas mensais, um título que paga cupons periódicos e um projeto de uma empresa que gera caixa durante vários anos são avaliados assim: trazendo cada fluxo a valor presente e somando. É a ferramenta central para saber se uma proposta vale a pena ou para comparar alternativas com prazos diferentes.",
+          "A escolha da taxa de desconto exige cuidado e coerência. Ela deve refletir o risco do fluxo avaliado (fluxos mais arriscados pedem taxas maiores), a inflação (se os fluxos estão em valores nominais, use taxa nominal; se estão em valores reais, use taxa real), a moeda (fluxos em dólar devem ser descontados com taxa em dólar) e o prazo. Misturar, por exemplo, fluxos em reais correntes com uma taxa real leva a erros importantes.",
+          "No dia a dia, o conceito explica coisas que parecem enigmas: por que um desconto para pagamento à vista pode valer a pena (se o desconto for maior do que o rendimento do dinheiro no período), por que dívidas de longo prazo parecem leves hoje, mas pesam depois, e por que \"parcelado sem juros\" tem um custo implícito para o vendedor, que o repassa ao preço.",
+          "Para decidir entre receber agora ou depois, compare sempre em valores equivalentes no tempo. Você pode trazer tudo a valor presente ou levar tudo a valor futuro; o importante é usar a mesma data de referência e uma taxa coerente com o risco e a moeda."
+        ],
+        "exemplo": "Receber R$ 1.100 daqui a um ano, com taxa de desconto de 10% ao ano, tem valor presente de 1.100 ÷ 1,10 = R$ 1.000. Se a taxa exigida for de 20% ao ano, o valor presente cai para 1.100 ÷ 1,20 ≈ R$ 916,67. O fluxo futuro é o mesmo; a taxa de desconto muda o quanto ele vale hoje.",
+        "ideiaPrincipal": "O mesmo fluxo futuro pode ter valores presentes diferentes conforme a taxa de desconto.",
+        "minutos": 4,
+        "atencao": "Não existe uma taxa de desconto \"certa\" universal: ela depende do risco, da moeda, da inflação e do prazo do fluxo analisado.",
+        "quiz": [
+          {
+            "pergunta": "Qual é o valor presente de R$ 2.200 a receber daqui a um ano, com taxa de desconto de 10% ao ano?",
+            "opcoes": [
+              "R$ 2.420",
+              "R$ 2.200",
+              "R$ 2.000",
+              "R$ 1.980"
+            ],
+            "correta": 2,
+            "explicacao": "VP = 2.200 ÷ 1,10 = R$ 2.000."
+          },
+          {
+            "pergunta": "O que acontece com o valor presente de um fluxo futuro quando a taxa de desconto aumenta?",
+            "opcoes": [
+              "Torna-se negativo sempre",
+              "Fica igual",
+              "Aumenta",
+              "Diminui"
+            ],
+            "correta": 3,
+            "explicacao": "Taxas maiores descontam mais o fluxo futuro, reduzindo seu valor hoje."
+          },
+          {
+            "pergunta": "Qual é o valor presente de R$ 1.210 a receber em 2 anos, com taxa de 10% ao ano?",
+            "opcoes": [
+              "R$ 1.000",
+              "R$ 1.100",
+              "R$ 1.331",
+              "R$ 968"
+            ],
+            "correta": 0,
+            "explicacao": "VP = 1.210 ÷ (1,10)² = 1.210 ÷ 1,21 = R$ 1.000."
+          }
+        ]
+      },
+      {
+        "id": "5.2",
+        "titulo": "Balanço, DRE e fluxo de caixa",
+        "paragrafos": [
+          "Empresas, assim como pessoas, precisam organizar suas informações financeiras. Os demonstrativos contábeis fazem isso de maneira padronizada, permitindo que sócios, bancos, investidores e a própria gestão avaliem a situação do negócio. Para quem investe ou trabalha com empresas, saber ler os três principais relatórios é uma habilidade essencial.",
+          "O balanço patrimonial é uma fotografia da empresa em uma data. Ele apresenta os ativos (o que a empresa possui e tem a receber, como caixa, estoques, contas a receber, máquinas e imóveis), os passivos (o que ela deve, como fornecedores, empréstimos e impostos) e o patrimônio líquido (a parte dos sócios). A identidade contábil fundamental é: Ativos = Passivos + Patrimônio Líquido. Ela vale sempre, porque tudo o que a empresa tem foi financiado por terceiros (passivos) ou pelos sócios (patrimônio líquido).",
+          "A demonstração do resultado do exercício (DRE) é um filme de um período, como um trimestre ou um ano. Ela parte da receita, subtrai custos e despesas, impostos e outros itens, e chega ao lucro ou prejuízo. Mostra se a empresa ganhou ou perdeu dinheiro, do ponto de vista contábil, no período. A análise de margens (quanto do que se vende sobra como lucro) ajuda a comparar empresas e acompanhar sua evolução.",
+          "A demonstração dos fluxos de caixa mostra o dinheiro que realmente entrou e saiu, classificado em atividades operacionais (o dia a dia do negócio), de investimento (compra de máquinas, por exemplo) e de financiamento (empréstimos, pagamento de dividendos). Ela responde a uma pergunta diferente da DRE: de onde veio e para onde foi o caixa?",
+          "Essa diferença é fundamental: lucro contábil não é sinônimo de dinheiro disponível. Uma empresa pode vender muito a prazo, reconhecer receita imediatamente, mas só receber meses depois; pode ter lucro enquanto o estoque cresce ou os clientes atrasam; pode ter despesas contábeis, como depreciação, que reduzem o lucro sem sair do caixa naquele período; e pode precisar investir pesadamente. Empresas lucrativas no papel podem quebrar por falta de caixa, e empresas com prejuízo contábil podem ter caixa positivo por algum tempo.",
+          "Para analisar uma empresa, é recomendável olhar os três demonstrativos em conjunto e por vários anos, e não só o último. Observe a evolução de receitas e margens, o nível de endividamento em relação ao patrimônio e à geração de caixa, a capacidade de pagar juros, a qualidade das informações e as notas explicativas, que trazem critérios contábeis e riscos. Comparações são mais úteis entre empresas do mesmo setor.",
+          "Lembre também que contabilidade envolve escolhas e estimativas (como a vida útil de um equipamento ou a provisão para devedores duvidosos). Demonstrativos auditados e bem explicados oferecem mais segurança, mas nenhuma análise elimina a incerteza sobre o futuro."
+        ],
+        "exemplo": "Uma empresa vende R$ 50.000 a prazo em dezembro. A DRE de dezembro reconhece a receita, e o resultado contábil melhora. Mas o dinheiro só entra em janeiro. Se, enquanto isso, ela precisa pagar salários e fornecedores, pode enfrentar falta de caixa mesmo registrando lucro.",
+        "ideiaPrincipal": "Analise simultaneamente posição patrimonial (balanço), resultado (DRE) e caixa.",
+        "minutos": 3,
+        "atencao": "Lucro não é caixa. Sempre compare DRE e fluxo de caixa e verifique o endividamento no balanço.",
+        "quiz": [
+          {
+            "pergunta": "Uma empresa tem ativos de R$ 500.000 e passivos de R$ 300.000. Qual é o patrimônio líquido?",
+            "opcoes": [
+              "R$ 800.000",
+              "R$ 200.000",
+              "R$ 300.000",
+              "R$ 500.000"
+            ],
+            "correta": 1,
+            "explicacao": "Ativos = Passivos + PL, logo PL = 500.000 − 300.000 = R$ 200.000."
+          },
+          {
+            "pergunta": "A DRE mostra principalmente:",
+            "opcoes": [
+              "Somente o dinheiro em caixa",
+              "As dívidas futuras",
+              "As receitas, despesas e o resultado de um período",
+              "O patrimônio em uma data"
+            ],
+            "correta": 2,
+            "explicacao": "A DRE resume receitas e despesas em um período e chega ao lucro ou prejuízo contábil."
+          },
+          {
+            "pergunta": "Por que uma empresa pode ter lucro e ainda assim ficar sem caixa?",
+            "opcoes": [
+              "Porque vendas a prazo, estoques e investimentos afetam o caixa de modo diferente",
+              "Porque lucro é sempre dinheiro disponível",
+              "Porque o balanço não existe",
+              "Porque a contabilidade é ilegal"
+            ],
+            "correta": 0,
+            "explicacao": "Lucro contábil e caixa seguem regras e tempos diferentes: vendas a prazo e estoques, por exemplo, atrasam a entrada de dinheiro."
+          }
+        ]
+      },
+      {
+        "id": "5.3",
+        "titulo": "Valuation: fluxo de caixa descontado e múltiplos",
+        "paragrafos": [
+          "Quanto vale uma empresa? E quanto vale uma ação dela? Responder a isso é o objetivo do valuation, a estimativa do valor econômico de um ativo ou negócio com base em premissas. Vamos ver as duas abordagens mais conhecidas e, principalmente, aprender a enxergar seus limites.",
+          "A primeira abordagem é o fluxo de caixa descontado (FCD). A ideia é que o valor de um negócio é o valor presente do dinheiro que ele gerará no futuro. Projetam-se os fluxos de caixa dos próximos anos, estima-se o valor que o negócio terá depois do período projetado (chamado de valor terminal) e trazem-se todos os valores a valor presente, usando uma taxa de desconto coerente com os riscos. É a aplicação direta do que vimos na lição de valor presente.",
+          "O FCD é poderoso, mas sensível. Como o futuro é incerto, pequenas mudanças nas premissas, como a taxa de crescimento, as margens ou a taxa de desconto, podem alterar muito o resultado. Imagine uma empresa avaliada com taxa de desconto de 10% e outra avaliação, igual em tudo, mas com 12%: o valor pode diferir substancialmente. Por isso, bons analistas trabalham com cenários (otimista, base, pessimista) e testam como o valor varia, em vez de apresentar um número único como verdade.",
+          "A segunda abordagem usa múltiplos, comparações relativas. O mais conhecido é o preço sobre lucro (P/L): divide-se o preço da ação pelo lucro por ação. Outro é o valor da firma sobre EBITDA (lucro antes de juros, impostos, depreciação e amortização), que considera também a dívida da empresa. Existem ainda múltiplos sobre receita, sobre patrimônio, e muitos outros. Eles permitem comparar empresas parecidas e ver se uma é negociada mais cara ou mais barata que as demais.",
+          "Mas múltiplos têm limites. Empresas de setores diferentes têm perfis distintos de crescimento, risco e investimentos, então seus múltiplos não são comparáveis diretamente. Diferenças de dívida, práticas contábeis, itens não recorrentes e expectativas de crescimento distorcem a leitura. Um P/L baixo pode indicar uma oportunidade ou refletir um negócio em dificuldade (a famosa \"armadilha de valor\"). Um P/L alto pode refletir expectativa de forte crescimento. O número, sozinho, não conclui nada.",
+          "Distinga também três conceitos que podem ser confundidos: o preço negociado (quanto o mercado paga hoje), o valor calculado (a estimativa por um modelo, que depende das premissas do analista) e o valor contábil (o que está registrado no balanço). Eles não são necessariamente iguais, e a diferença entre eles é justamente o que gera debates e decisões de compra e venda.",
+          "A principal lição do valuation é a humildade: ele não identifica uma verdade objetiva e imutável, e sim uma conclusão condicionada a hipóteses. Quem apresenta um valor com precisão excessiva, ignorando incertezas, merece desconfiança. Use valuation como forma de organizar o raciocínio e testar cenários, nunca como previsão garantida."
+        ],
+        "exemplo": "Se uma ação custa R$ 30 e o lucro anual por ação é de R$ 3, o P/L é 30 ÷ 3 = 10. Isso não significa automaticamente que a ação está barata: é preciso considerar o crescimento esperado, a estabilidade do lucro, a dívida e a qualidade do lucro (se há itens pontuais) e comparar com empresas semelhantes.",
+        "ideiaPrincipal": "Um valuation é uma conclusão condicionada a hipóteses, não uma previsão garantida.",
+        "minutos": 4,
+        "atencao": "Múltiplo baixo não é sinônimo de \"barato\", e múltiplo alto não é sinônimo de \"caro\". Sempre compare empresas comparáveis e entenda as premissas.",
+        "quiz": [
+          {
+            "pergunta": "Uma ação custa R$ 24 e o lucro por ação é de R$ 3. Qual é o P/L?",
+            "opcoes": [
+              "0,125",
+              "72",
+              "27",
+              "8"
+            ],
+            "correta": 3,
+            "explicacao": "P/L = preço ÷ lucro por ação = 24 ÷ 3 = 8."
+          },
+          {
+            "pergunta": "No fluxo de caixa descontado, o que se faz com os fluxos projetados?",
+            "opcoes": [
+              "Soma-se sem ajuste",
+              "Multiplicam-se pelo preço da ação",
+              "Ignoram-se os riscos",
+              "Trazem-se a valor presente por uma taxa de desconto"
+            ],
+            "correta": 3,
+            "explicacao": "O FCD traz os fluxos futuros a valor presente usando uma taxa coerente com o risco."
+          },
+          {
+            "pergunta": "Por que um valuation não deve ser tratado como previsão garantida?",
+            "opcoes": [
+              "Porque cálculos são proibidos",
+              "Porque o futuro é incerto e o resultado depende das premissas escolhidas",
+              "Porque só empresas pequenas podem ser avaliadas",
+              "Porque o preço nunca muda"
+            ],
+            "correta": 1,
+            "explicacao": "Pequenas mudanças em crescimento, margens e taxa de desconto alteram muito o valor calculado."
+          }
+        ]
+      },
+      {
+        "id": "5.4",
+        "titulo": "Portfólios, correlação e alocação de ativos",
+        "paragrafos": [
+          "Até aqui falamos de investimentos isolados. Na prática, investidores montam carteiras (ou portfólios), conjuntos de ativos que combinam diferentes retornos e riscos. A pergunta passa a ser: como os ativos se comportam juntos? Essa mudança de perspectiva é a base da teoria moderna de portfólios.",
+          "O retorno de uma carteira é, em termos simples, a média ponderada dos retornos de seus componentes, de acordo com os pesos investidos. Se 60% do dinheiro está no ativo A e 40% no ativo B, o retorno da carteira é 0,6 × retorno de A + 0,4 × retorno de B. Se A sobe 10% e B cai 5%, o retorno simplificado é 0,6 × 10% + 0,4 × (−5%) = 6% − 2% = 4%, antes de custos e impostos.",
+          "O risco, porém, não é a simples média dos riscos individuais, e aqui está a parte interessante. O risco da carteira depende de como os ativos variam em conjunto. Essa relação é medida pela correlação, um número entre −1 e +1 que indica o grau de associação linear entre os retornos de dois ativos. Correlação próxima de +1 significa que se movem juntos; próxima de 0, que se movem de modo independente; próxima de −1, que tendem a se mover em direções opostas. Combinar ativos com correlação baixa ou negativa pode reduzir o risco total da carteira sem necessariamente reduzir o retorno esperado, e esse é o efeito da diversificação em números.",
+          "É importante lembrar que as correlações não são fixas. Elas podem mudar ao longo do tempo e, em crises, ativos que normalmente se comportavam de forma independente podem passar a cair juntos. Por isso, a diversificação nunca é uma proteção absoluta.",
+          "A alocação de ativos é a decisão sobre quanto investir em cada classe: renda fixa, ações, imóveis, ativos no exterior, caixa e assim por diante. Estudos clássicos sugerem que essa decisão tem grande influência sobre a variabilidade dos resultados de uma carteira, muitas vezes maior do que a escolha de um título específico. A alocação deve refletir os objetivos, o prazo, a tolerância a risco e a capacidade de suportar perdas.",
+          "Com o tempo, os preços mudam e os pesos se afastam das metas: se as ações sobem muito, passam a ocupar uma parcela maior do que a planejada. O rebalanceamento é o ajuste dos pesos para voltar às metas, comprando o que ficou abaixo e vendendo o que ficou acima. Ele ajuda a manter o nível de risco desejado, mas tem custos (corretagem, impostos), que precisam ser considerados.",
+          "Modelos como o de média-variância, que busca a melhor combinação entre retorno esperado e risco, ajudam a organizar o raciocínio, mas dependem de estimativas incertas de retornos, volatilidades e correlações, que são calculadas a partir do passado e podem não se repetir. Use-os como guia, e não como oráculo."
+        ],
+        "exemplo": "Uma carteira tem 50% no ativo A e 50% no ativo B. Em um período, A sobe 20% e B cai 10%. O retorno da carteira é 0,5 × 20% + 0,5 × (−10%) = 10% − 5% = 5%, antes de custos. Se tivesse tudo em A, teria ganhado 20%, mas também teria assumido todo o risco de A.",
+        "ideiaPrincipal": "Uma boa composição depende de objetivos, correlações, capacidade de suportar perdas e incertezas.",
+        "minutos": 4,
+        "atencao": "Ter muitos ativos não significa estar diversificado: se todos reagem do mesmo modo aos mesmos fatores, a correlação é alta e o benefício é pequeno.",
+        "quiz": [
+          {
+            "pergunta": "Uma carteira tem 60% no ativo A, que subiu 10%, e 40% no ativo B, que caiu 5%. Qual foi o retorno da carteira?",
+            "opcoes": [
+              "2,5%",
+              "10%",
+              "5%",
+              "4%"
+            ],
+            "correta": 3,
+            "explicacao": "0,6 × 10% + 0,4 × (−5%) = 6% − 2% = 4%."
+          },
+          {
+            "pergunta": "O que mede a correlação entre dois ativos?",
+            "opcoes": [
+              "O grau em que seus retornos se movem juntos",
+              "O imposto devido",
+              "O preço de cada um",
+              "A liquidez de cada um"
+            ],
+            "correta": 0,
+            "explicacao": "A correlação indica o quanto os retornos de dois ativos variam em conjunto, entre −1 e +1."
+          },
+          {
+            "pergunta": "O que é rebalanceamento?",
+            "opcoes": [
+              "Trocar de corretora",
+              "Comprar apenas o ativo que mais subiu",
+              "Ajustar os pesos para voltar às proporções-alvo",
+              "Vender toda a carteira"
+            ],
+            "correta": 2,
+            "explicacao": "Rebalancear é reequilibrar a carteira de acordo com a alocação planejada, considerando custos e tributos."
+          }
+        ]
+      },
+      {
+        "id": "5.5",
+        "titulo": "Derivativos, hedge e alavancagem",
+        "paragrafos": [
+          "Derivativos têm fama de complicados e perigosos, e de fato podem ser. Mas são também ferramentas usadas diariamente por empresas, bancos e produtores rurais para reduzir incertezas. Entender o básico ajuda a ler notícias e a avaliar propostas com mais senso crítico. Importante: esta lição é educativa e não recomenda o uso de derivativos por quem não conhece profundamente seus riscos.",
+          "Derivativos são contratos cujo valor deriva de outra variável ou ativo, chamado de ativo-objeto ou subjacente: juros, câmbio, preços de ações ou de commodities, índices e outros. Os tipos mais conhecidos são os contratos futuros e a termo (acordos para comprar ou vender algo em data futura por preço combinado), as opções (que dão o direito, mas não a obrigação, de comprar ou vender a um preço definido) e os swaps (trocas de fluxos, como trocar uma dívida com juros variáveis por outra com juros fixos). Alguns são negociados em bolsa, com regras padronizadas; outros são contratados diretamente entre as partes.",
+          "O principal uso econômico dos derivativos é o hedge, a proteção contra variações de preços. Um exportador, um produtor de soja ou uma empresa com dívidas em dólar pode usar derivativos para travar, em parte, o preço ou a taxa de câmbio. Isso reduz a incerteza sobre o resultado futuro. Mas proteção não é gratuita: há custos (prêmios, taxas, margens), e pode haver o risco de base, quando o contrato não acompanha perfeitamente a exposição real (por exemplo, diferenças de prazo, de quantidade ou de ativo). A proteção também pode abrir mão de ganhos: quem fixa o câmbio hoje não aproveita uma eventual melhora depois.",
+          "Os derivativos também podem ser usados para especulação, isto é, para apostar na direção dos preços buscando lucro. Especuladores são parte do mercado e podem trazer liquidez, mas assumem riscos elevados.",
+          "É aí que entra a alavancagem: usar capital de terceiros ou contratos que exigem pouco capital para ter uma exposição econômica muito maior que o capital próprio. Quem tem R$ 1.000 e assume uma exposição de R$ 5.000 está alavancado cinco vezes. Se o ativo sobe 10%, o ganho é de R$ 500, ou 50% do capital. Mas, se cair 10%, a perda também é de R$ 500, metade do capital, e quedas maiores podem eliminar tudo e até gerar dívidas. A alavancagem amplia ganhos e perdas.",
+          "Muitas operações exigem depósito de margem ou garantias e ajustes diários: se o mercado se move contra a posição, o investidor precisa colocar mais recursos rapidamente, ou a posição é encerrada com prejuízo. Esse mecanismo explica por que perdas em derivativos podem ocorrer de forma muito rápida.",
+          "Por isso, a postura prudente é: entender exatamente o que se contrata; saber o pior cenário possível; não usar alavancagem com dinheiro de que se precisa; e desconfiar de ofertas que prometem ganhos fáceis com opções, mini-contratos ou \"robôs\" de investimento. Derivativos são ferramentas de gestão de risco que também podem produzir perdas expressivas."
+        ],
+        "exemplo": "Uma empresa vai pagar US$ 100.000 a um fornecedor em três meses. Para reduzir a incerteza sobre quantos reais precisará, ela pode fixar antecipadamente parte do câmbio por meio de um instrumento adequado. O desembolso em reais fica mais previsível, mas há custos e obrigações, e se o dólar cair, ela não aproveita totalmente a queda na parte protegida.",
+        "ideiaPrincipal": "Derivativos são ferramentas de gestão de risco que também podem produzir perdas expressivas.",
+        "minutos": 4,
+        "atencao": "Alavancagem multiplica tanto ganhos quanto perdas. Ofertas que prometem ganhos fáceis e rápidos com derivativos merecem muita cautela.",
+        "quiz": [
+          {
+            "pergunta": "O que é hedge?",
+            "opcoes": [
+              "Um imposto",
+              "Uma estratégia de proteção contra variações de preços ou taxas",
+              "Um tipo de ação",
+              "Uma aposta de alto risco"
+            ],
+            "correta": 1,
+            "explicacao": "Hedge é proteção contra riscos de variação de preços, taxas de câmbio, juros, entre outros."
+          },
+          {
+            "pergunta": "Um investidor com R$ 1.000 assume exposição de R$ 5.000 e o ativo cai 10%. Qual é a perda sobre o capital próprio?",
+            "opcoes": [
+              "50%",
+              "10%",
+              "100%",
+              "5%"
+            ],
+            "correta": 0,
+            "explicacao": "Perda de 10% sobre R$ 5.000 = R$ 500, ou 50% dos R$ 1.000 de capital."
+          },
+          {
+            "pergunta": "Qual alternativa descreve melhor uma opção?",
+            "opcoes": [
+              "Um título do governo",
+              "Obrigação de comprar sempre",
+              "Direito, mas não obrigação, de comprar ou vender a um preço definido",
+              "Um depósito bancário"
+            ],
+            "correta": 2,
+            "explicacao": "Opções dão ao titular o direito (e não o dever) de exercer a compra ou a venda, mediante o pagamento de um prêmio."
+          }
+        ]
+      },
+      {
+        "id": "5.6",
+        "titulo": "Crises financeiras, regulação e leitura crítica de dados",
+        "paragrafos": [
+          "Esta é a última lição do curso e reúne duas competências que valem para toda a vida: entender por que ocorrem crises financeiras e saber ler criticamente dados e notícias econômicas. Em um mundo cheio de gráficos, manchetes e previsões, saber questionar é tão importante quanto saber calcular.",
+          "Crises financeiras são episódios de forte instabilidade, em que há perda de confiança, quedas bruscas de preços de ativos, dificuldades de pagamento e, muitas vezes, recessão. Não existe uma causa única. Em muitas crises aparecem combinações de fatores: endividamento excessivo de famílias, empresas ou governos; descasamento de prazos (financiar ativos de longo prazo com dívidas de curtíssimo prazo); bolhas de preços, em que ativos sobem muito além de qualquer fundamento e depois caem; perda súbita de confiança que leva a corridas de saques e à escassez de liquidez; choques externos, como mudanças bruscas nos preços de commodities ou nas taxas de juros internacionais; e fragilidades institucionais, como regulação frouxa ou má gestão de riscos.",
+          "Para reduzir a probabilidade e o custo das crises, os países adotam regulação prudencial: exigência de capital mínimo para que os bancos absorvam perdas, requisitos de liquidez, limites de risco, testes de estresse, supervisão e mecanismos de proteção de depositantes e de resolução de instituições em dificuldade. Essas regras ajudam, mas não eliminam o risco, e o sistema financeiro está sempre evoluindo, com novos produtos, participantes e formas de risco que a regulação precisa acompanhar.",
+          "Passemos à leitura crítica de dados. Antes de acreditar em um número, pergunte: qual a fonte (é oficial, acadêmica, de um interesse específico)? Qual a data e o período? Qual a definição exata (o que está sendo contado)? Qual a unidade (reais correntes, reais de hoje, percentual do PIB, per capita)? E qual o método (amostra, estimativa, revisões)? Gráficos podem enganar por escalas cortadas, períodos escolhidos a dedo ou comparações inadequadas.",
+          "Um erro clássico é confundir correlação com causalidade. Dois fenômenos que variam juntos não necessariamente têm relação de causa e efeito: podem ser influenciados por um terceiro fator ou coincidir por acaso. Para afirmar que A causa B, é preciso evidências adicionais, como mecanismos plausíveis, controle de outras variáveis e testes.",
+          "Comparações entre países exigem cuidado com inflação, câmbio, estrutura etária, tamanho da economia e diferenças estatísticas. E projeções devem explicitar suas hipóteses, mostrar intervalos possíveis e reconhecer limitações. Quem afirma saber exatamente o que acontecerá com juros, câmbio ou bolsa daqui a um ano está exagerando.",
+          "O objetivo da etapa avançada, portanto, não é prever tudo, mas raciocinar com evidências e reconhecer incertezas. Ao fechar este curso, leve três hábitos: conferir a fonte e a definição antes de tirar conclusões, pensar em cenários e não em certezas, e conectar os temas que estudou, do orçamento pessoal ao sistema financeiro, para decidir com mais autonomia e menos medo."
+        ],
+        "exemplo": "Uma manchete diz que \"a dívida de um país duplicou\". Antes de concluir, investigue: foi medida em moeda corrente, em termos reais ou como proporção do PIB? Qual foi o período? A metodologia mudou? Uma dívida que dobra em valores nominais, em um país com inflação alta e economia crescendo, pode ter ficado estável em proporção do PIB.",
+        "ideiaPrincipal": "Na etapa avançada, o objetivo não é prever tudo; é raciocinar com evidências e reconhecer incertezas.",
+        "minutos": 3,
+        "atencao": "Correlação não demonstra causalidade. Duas séries podem subir juntas por coincidência ou por influência de um terceiro fator.",
+        "quiz": [
+          {
+            "pergunta": "Qual destes é um fator frequentemente associado a crises financeiras?",
+            "opcoes": [
+              "Moeda única no mundo inteiro",
+              "Endividamento excessivo e perda súbita de confiança",
+              "Preços sempre estáveis",
+              "Ausência total de bancos"
+            ],
+            "correta": 1,
+            "explicacao": "Endividamento excessivo, descasamento de prazos, bolhas e perda de confiança aparecem em muitas crises."
+          },
+          {
+            "pergunta": "Duas séries de dados variam juntas. O que se pode concluir apenas com essa informação?",
+            "opcoes": [
+              "Que são idênticas",
+              "Que ambas são falsas",
+              "Que existe correlação, mas a causalidade exige mais evidências",
+              "Que uma causa a outra"
+            ],
+            "correta": 2,
+            "explicacao": "Correlação indica associação; para concluir causa e efeito são necessárias evidências adicionais."
+          },
+          {
+            "pergunta": "Antes de interpretar uma manchete com um número econômico, o que convém verificar?",
+            "opcoes": [
+              "Fonte, período, definição, unidade e método",
+              "Somente a cor do gráfico",
+              "Apenas se o título é chamativo",
+              "Se o número é par"
+            ],
+            "correta": 0,
+            "explicacao": "Fonte, data, definição, unidade e método determinam o que o número realmente significa."
+          }
+        ]
+      }
+    ],
+    "imagem": "img/m5",
+    "avisoEducativo": false,
+    "alt": "Gráfico de pizza, notebook com gráficos, lupa e bússola, símbolos da análise de finanças avançadas."
+  }
+]

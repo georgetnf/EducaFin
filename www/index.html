@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EducaFin</title>
+  <link rel="icon" href="img/icon.svg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topo">
+    <button class="voltar" id="btn-voltar" aria-label="Voltar" hidden>&#8592;</button>
+    <h1 id="titulo-tela">EducaFin</h1>
+  </header>
+  <main id="tela" tabindex="-1"></main>
+  <nav class="abas" aria-label="Navegação principal">
+    <a href="#/" data-rota="inicio"><span aria-hidden="true">&#127968;</span>Início</a>
+    <a href="#/orcamento" data-rota="orcamento"><span aria-hidden="true">&#128178;</span>Orçamento</a>
+    <a href="#/dividas" data-rota="dividas"><span aria-hidden="true">&#129534;</span>Dívidas</a>
+    <a href="#/investimentos" data-rota="investimentos"><span aria-hidden="true">&#128200;</span>Investir</a>
+    <a href="#/config" data-rota="config"><span aria-hidden="true">&#9881;</span>Ajustes</a>
+  </nav>
+  <script src="js/calc.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/orcamento.js"></script>
+  <script src="js/dados.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

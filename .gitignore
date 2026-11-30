@@ -1,0 +1,9 @@
+node_modules/
+.vs/
+android/build/
+android/app/build/
+android/.gradle/
+android/.idea/
+android/local.properties
+www/videos/
+*.apk
