@@ -45,36 +45,6 @@ Rodar a partir do código
 
 Pré-requisitos: Node.js e Android Studio.
 
-bash
-# 1. Clonar o repositório
-git clone https://github.com/georgetnf/EducaFin.git
-cd EducaFin
-
-# 2. Instalar dependências
-npm install
-
-# 3. Sincronizar os arquivos web com o projeto Android
-npx cap sync android
-
-# 4. Abrir no Android Studio e executar no emulador ou aparelho
-npx cap open android
-🎬 Demonstração
-
-Vídeos mostrando as funcionalidades do app (Introdução, Quiz, Funcionalidades e Relatórios):
-
-Assistir no Google Drive
-<!-- Adicione prints do app aqui: ![Tela inicial](docs/screenshots/home.png) -->
-🧪 Qualidade e testes
-Testado em aparelho Android físico e emulador
-Métricas de tamanho do código (SLOC/KSLOC)
-Controle de configuração via Git/GitHub
-🗺️ Roadmap
-[x] Levantamento e proposta (Atividade Extensionista I)
-[x] Projeto: viabilidade, requisitos e modelos (Atividade Extensionista II)
-[x] MVP funcional com curso, quiz e relatórios (Atividade Extensionista III)
-[ ] Novos módulos e conteúdos
-[ ] Publicação na Google Play
-⚖️ Aviso
 
 O conteúdo do EducaFin é educativo e não constitui recomendação de investimento ou consultoria financeira.
 
@@ -82,6 +52,3 @@ O conteúdo do EducaFin é educativo e não constitui recomendação de investim
 
 George Tunes Filho Engenharia de Software, UNINTER, Lajeado/RS GitHub: @georgetnf
 
-📄 Licença
-
-Defina a licença do projeto (por exemplo, MIT) e adicione o arquivo LICENSE.
