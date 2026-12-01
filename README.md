@@ -26,16 +26,6 @@ HTML, CSS e JavaScript (interface)
 Capacitor (empacotamento híbrido para Android)
 Android Studio / emulador e aparelho físico para testes
 Git e GitHub para controle de configuração
-📂 Estrutura do repositório
-EducaFin/
-├── www/                  # Código-fonte do app (HTML, CSS, JS)
-│   └── content/
-│       └── modulos.json  # Conteúdo do curso (módulos e aulas)
-├── android/              # Projeto Android gerado pelo Capacitor
-├── capacitor.config.*    # Configuração do Capacitor
-└── package.json
-
-⚠️ Ajuste a árvore acima conforme a estrutura real do repositório.
 
 🚀 Como executar
 Instalar o APK
