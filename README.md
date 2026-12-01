@@ -15,19 +15,28 @@ ODS 1 – Erradicação da Pobreza	Prevenção do superendividamento
 ODS 10 – Redução das Desigualdades	Inclusão digital e financeira
 ✨ Funcionalidades
 📚 Curso completo com 5 módulos e 30 aulas, com capas ilustradas
+
 🧠 Quiz para fixar o conteúdo
+
 📊 Relatórios de acompanhamento
+
 🎨 Temas de cor personalizáveis
+
 📱 Design responsivo, pensado para celulares
+
 🔒 Privacidade total: dados armazenados apenas no aparelho, sem coleta (LGPD)
+
 📴 Funciona offline
+
 🛠️ Tecnologias
+
 HTML, CSS e JavaScript (interface)
 Capacitor (empacotamento híbrido para Android)
 Android Studio / emulador e aparelho físico para testes
 Git e GitHub para controle de configuração
 
 🚀 Como executar
+
 Instalar o APK
 Acesse a aba Releases deste repositório.
 Baixe o arquivo .apk da versão mais recente.
